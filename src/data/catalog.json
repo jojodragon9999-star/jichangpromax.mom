@@ -1,0 +1,2891 @@
+[
+  {
+    "id": "kexinyun",
+    "name": "可信云",
+    "url": "https://work.kosingaff.com/#/?code=rjPHiANt",
+    "coupons": [
+      {
+        "code": "kexin888",
+        "rule": "轻量不限时包不参与活动。"
+      }
+    ],
+    "fields": {
+      "线路类型": "全 IEPL 专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点 x1",
+      "速度": "截图标注晚高峰不降速；单节点峰值最高 2.5Gbps（官方资料描述）",
+      "IP 类型": "原生 IP（官方资料描述）",
+      "设备限制": "不限设备，多设备同时在线",
+      "节点规模": "60+ 节点（截图描述）",
+      "客户端": "自研客户端"
+    },
+    "details": [
+      "年费小礼包：60GB/月；每30天自动刷新；全 IEPL；原生 IP；支持 Netflix、Disney+、ChatGPT、TikTok；不限设备。",
+      "基础版：150GB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "标准版：300GB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "专业版：600GB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "旗舰版：1.5TB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "轻量不限时包：50GB、一次性购买、永久有效；不参与活动。"
+    ],
+    "regions": "截图列出：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2；另有“60+节点”描述。",
+    "rows": [
+      {
+        "id": "annual-60",
+        "title": "年费小礼包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "basic-150",
+        "title": "基础版 Basic",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "standard-300",
+        "title": "标准版 Standard",
+        "price": "¥50",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "pro-600",
+        "title": "专业版 Pro",
+        "price": "¥100",
+        "quota": "600GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "ultimate-1500",
+        "title": "旗舰版 Ultimate",
+        "price": "¥200",
+        "quota": "1.5TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "lifetime-50",
+        "title": "轻量不限时包",
+        "price": "¥50",
+        "quota": "50GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "firefly",
+    "name": "Firefly",
+    "url": "https://vip02.fireflyaff.com/#/?code=C0n61tH0",
+    "coupons": [
+      {
+        "code": "firefly",
+        "rule": "截图标注8折，年付版不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IPLC 专线",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "官方描述全节点不限速",
+      "IP 类型": "原生 IP（官方资料描述）",
+      "设备限制": "不限客户端及设备数量",
+      "客户端": "专属客户端，下载登录即用；截图称不提供订阅链接"
+    },
+    "details": [
+      "年付版：每月60GB，年付¥96。",
+      "Lite：每月150GB，月付¥25。",
+      "Plus：每月300GB，月付¥45。",
+      "Blaze：每月600GB，月付¥85。",
+      "Nova：每月1000GB，月付¥150。",
+      "不限时：一次性¥100，100GB，不按月刷新。"
+    ],
+    "regions": "香港、新加坡、日本、美国。",
+    "rows": [
+      {
+        "id": "firefly-1",
+        "title": "Firefly 年付版",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "firefly-2",
+        "title": "Firefly Lite",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "firefly-3",
+        "title": "Firefly Plus",
+        "price": "¥45",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "firefly-4",
+        "title": "Firefly Blaze",
+        "price": "¥85",
+        "quota": "600GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "firefly-5",
+        "title": "Firefly Nova",
+        "price": "¥150",
+        "quota": "1000GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "firefly-6",
+        "title": "Firefly 不限时",
+        "price": "¥100",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "weifeng",
+    "name": "微风网络",
+    "url": "https://edp01.breezenetaff.com/#/?code=bjcyp1nF",
+    "coupons": [
+      {
+        "code": "weifengse",
+        "rule": "截图标注9折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IEPL 专线",
+      "协议": "VLESS",
+      "IP 类型": "多地原生 IP 节点（官方资料描述）",
+      "设备限制": "专属客户端使用；截图未明确并发数量",
+      "客户端": "专属客户端，下载登录即用；截图称不提供订阅链接"
+    },
+    "details": [
+      "清风：年付¥137，每月100GB。",
+      "乘风：月付¥27，每月200GB。",
+      "破风：月付¥57，每月500GB。",
+      "御风：月付¥127，每月1200GB。",
+      "信风不限时：一次性¥200，270GB。",
+      "长风不限时：一次性¥370，570GB。"
+    ],
+    "regions": "香港、新加坡、日本、美国等；截图未给出节点数量。",
+    "rows": [
+      {
+        "id": "weifeng-1",
+        "title": "清风 Breeze",
+        "price": "¥137",
+        "quota": "100GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "weifeng-2",
+        "title": "乘风 Riding",
+        "price": "¥27",
+        "quota": "200GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weifeng-3",
+        "title": "破风 Breaking",
+        "price": "¥57",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weifeng-4",
+        "title": "御风 Mastery",
+        "price": "¥127",
+        "quota": "1200GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weifeng-5",
+        "title": "信风不限时",
+        "price": "¥200",
+        "quota": "270GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "weifeng-6",
+        "title": "长风不限时",
+        "price": "¥370",
+        "quota": "570GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "wuyou",
+    "name": "无忧链接",
+    "url": "https://wep01.worryfreeaff.com/#/?code=vKWEkO9a",
+    "coupons": [
+      {
+        "code": "wuyou666",
+        "rule": "截图标注8折，年付MINI链接不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "截图未明确；需核实是否为专线或中转",
+      "协议": "截图未明确",
+      "流量倍率": "官方描述全线节点无倍率",
+      "速度": "官方描述不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备数量",
+      "客户端": "专属客户端，下载登录即用；截图称不提供订阅链接"
+    },
+    "details": [
+      "MINI链接：年付¥79，每月40GB。",
+      "舒心链接：月付¥19，每月100GB。",
+      "省心链接：月付¥33，每月200GB。",
+      "随心链接：月付500GB，截图价格识别不清，待复核。",
+      "忘忧链接：月付1000GB，截图价格识别不清，待复核。",
+      "永久不限时包：100GB¥108、300GB¥298，一次性购买。"
+    ],
+    "regions": "香港、新加坡、日本、美国；截图未提供数量。",
+    "rows": [
+      {
+        "id": "wuyou-1",
+        "title": "MINI链接",
+        "price": "¥79",
+        "quota": "40GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "wuyou-2",
+        "title": "舒心链接",
+        "price": "¥19",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "wuyou-3",
+        "title": "省心链接",
+        "price": "¥33",
+        "quota": "200GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "wuyou-4",
+        "title": "随心链接",
+        "price": "截图疑似¥61",
+        "quota": "500GB/月",
+        "period": "月付，价格待复核",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "wuyou-5",
+        "title": "忘忧链接",
+        "price": "截图疑似¥77",
+        "quota": "1000GB/月",
+        "period": "月付，价格待复核",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "wuyou-6",
+        "title": "100G永久不限时",
+        "price": "¥108",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "wuyou-7",
+        "title": "300G永久不限时",
+        "price": "¥298",
+        "quota": "300GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "shanyue",
+    "name": "闪跃",
+    "url": "https://vip02.flashleapaff.com/#/?code=W6Um323D",
+    "coupons": [
+      {
+        "code": "shanyue",
+        "rule": "截图标注部分套餐8折，年付版不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "纯 IPLC 专线",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "官方描述晚高峰稳定、全节点不限速",
+      "IP 类型": "原生 IP（官方资料描述）",
+      "设备限制": "专属客户端使用；具体并发数量截图未明确",
+      "客户端": "专属客户端，下载登录即用；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "各档按表格所列周期提供月度流量；年付版60GB/月，月付档依次150GB、300GB、600GB、1000GB。"
+    ],
+    "regions": "香港、日本、美国等热门地区。",
+    "rows": [
+      {
+        "id": "shanyue-1",
+        "title": "闪跃年付版",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "shanyue-2",
+        "title": "闪动 Flicken",
+        "price": "¥24",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shanyue-3",
+        "title": "跃跃 Leap（截图英文识别不清）",
+        "price": "¥44",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shanyue-4",
+        "title": "闪跃 Teleport",
+        "price": "¥84",
+        "quota": "600GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shanyue-5",
+        "title": "跃迁 Warp",
+        "price": "¥134",
+        "quota": "1000GB/月",
+        "period": "月付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "lingmao",
+    "name": "灵猫网络",
+    "url": "https://vip02.civetaff.com/#/?code=DvsXt8dj",
+    "coupons": [
+      {
+        "code": "lingmao",
+        "rule": "截图标注8折，年付小包不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "中转优化线路（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "官方描述1倍",
+      "速度": "官方描述不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备",
+      "客户端": "专属客户端，下载登录即用；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "以上套餐分别按年付、季付或月付提供表列月度流量；截图未显示详细重置规则。"
+    ],
+    "regions": "香港、台湾、日本、美国、新加坡等。",
+    "rows": [
+      {
+        "id": "lingmao-1",
+        "title": "灵猫年付小包",
+        "price": "¥85",
+        "quota": "45GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "lingmao-2",
+        "title": "灵猫年付 Small",
+        "price": "¥195",
+        "quota": "150GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "lingmao-3",
+        "title": "灵猫年付 Big",
+        "price": "¥295",
+        "quota": "300GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "lingmao-4",
+        "title": "灵猫季付 Big",
+        "price": "¥125",
+        "quota": "300GB/月",
+        "period": "季付",
+        "reason": "季付另计"
+      },
+      {
+        "id": "lingmao-5",
+        "title": "灵猫月付 Small",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "lingmao-6",
+        "title": "灵猫月付 Big",
+        "price": "¥45",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "kuajie",
+    "name": "跨界云",
+    "url": "https://vip02.kuajieaff.com/#/?code=2o1dZMVg",
+    "coupons": [
+      {
+        "code": "kuajie",
+        "rule": "截图标注8折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "专线网络（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "主打低延迟、高速连接（官方描述）",
+      "IP 类型": "截图未明确",
+      "设备限制": "截图未明确",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确",
+      "支付方式": "微信、支付宝（截图描述）"
+    },
+    "details": [
+      "套餐覆盖60GB/月年付小包至1.5TB/月高流量档；支持月付、季付、年付的描述，具体季付档位截图未列明。"
+    ],
+    "regions": "截图未明确。",
+    "rows": [
+      {
+        "id": "kuajie-1",
+        "title": "跨界年付版",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "kuajie-2",
+        "title": "轻云 Lite",
+        "price": "¥20",
+        "quota": "120GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuajie-3",
+        "title": "跃云 Leap",
+        "price": "¥40",
+        "quota": "330GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuajie-4",
+        "title": "凌云 Soar",
+        "price": "¥90",
+        "quota": "830GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuajie-5",
+        "title": "FF Infinity",
+        "price": "¥130",
+        "quota": "1.5TB/月",
+        "period": "月付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "feimao",
+    "name": "飞猫云",
+    "url": "https://flycat1.flycatvipaff.cc/#/?code=V6XVfgUf",
+    "coupons": [
+      {
+        "code": "flycatess",
+        "rule": "截图标注8折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "截图未明确为专线；品牌介绍侧重专属客户端",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "截图未明确",
+      "IP 类型": "截图未明确",
+      "设备限制": "截图未明确",
+      "客户端": "专属客户端，下载App登录即用；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "年付档50GB/月；月付档依次150GB、300GB、600GB、1000GB；另有一次性1000GB流量包及500GB/月定制档。"
+    ],
+    "regions": "亚太及欧美热门地区；截图未给出具体地区和数量。",
+    "rows": [
+      {
+        "id": "feimao-1",
+        "title": "飞猫年付档",
+        "price": "¥84",
+        "quota": "50GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "feimao-2",
+        "title": "飞猫基础档",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "feimao-3",
+        "title": "飞猫星环版",
+        "price": "¥45",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "feimao-4",
+        "title": "飞猫银河版",
+        "price": "¥85",
+        "quota": "600GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "feimao-5",
+        "title": "飞猫高阶档",
+        "price": "¥150",
+        "quota": "1000GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "feimao-6",
+        "title": "飞猫永久流量包",
+        "price": "¥680",
+        "quota": "1000GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "feimao-7",
+        "title": "飞猫定制套餐",
+        "price": "¥550",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "weitu",
+    "name": "唯兔云",
+    "url": "https://fast.v2yunvipaff.com/#/?code=WK64VcLQ",
+    "coupons": [
+      {
+        "code": "rabbit",
+        "rule": "截图标注9折，年付加强专线与年付版限量款不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IPLC 专线",
+      "协议": "Trojan",
+      "流量倍率": "官方描述1倍",
+      "速度": "官方描述不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备连接",
+      "客户端": "专属客户端；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "截图列出两档年付、五档月付及三档一次性流量包。一次性包为独立流量商品，非月度订阅。"
+    ],
+    "regions": "截图未明确。",
+    "rows": [
+      {
+        "id": "weitu-1",
+        "title": "年付加强专线",
+        "price": "¥120",
+        "quota": "15GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-2",
+        "title": "年付版限量款",
+        "price": "¥79.90",
+        "quota": "45GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-3",
+        "title": "节假日限时开启",
+        "price": "¥14.90",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-4",
+        "title": "普通版",
+        "price": "¥19.90",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-5",
+        "title": "进阶版",
+        "price": "¥29.90",
+        "quota": "200GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-6",
+        "title": "专业版",
+        "price": "¥59.90",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-7",
+        "title": "高阶版",
+        "price": "¥119.90",
+        "quota": "1000GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "weitu-8",
+        "title": "永久不限时包",
+        "price": "¥100",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "weitu-9",
+        "title": "永久不限时包",
+        "price": "¥160",
+        "quota": "200GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "weitu-10",
+        "title": "永久不限时包",
+        "price": "¥340",
+        "quota": "500GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "u1s1",
+    "name": "U1S1",
+    "url": "https://pkdj7.vipaff.cc/#/?code=CdGJZMU4",
+    "coupons": [
+      {
+        "code": "U1S1",
+        "rule": "截图标注8折，特定年付包不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IPLC 专线",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "官方宣传2000Mbps带宽、晚高峰不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备同时连接",
+      "客户端": "专属客户端，下载登录即用；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "年付小包60GB/月；月付档依次120GB、300GB、700GB、1500GB。"
+    ],
+    "regions": "截图未明确。",
+    "rows": [
+      {
+        "id": "u1s1-1",
+        "title": "就是好用包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "u1s1-2",
+        "title": "普通人真够了包",
+        "price": "¥20",
+        "quota": "120GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "u1s1-3",
+        "title": "你以为用不到包",
+        "price": "¥40",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "u1s1-4",
+        "title": "高流量档（截图名称识别不清）",
+        "price": "¥100",
+        "quota": "700GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "u1s1-5",
+        "title": "我全都要包",
+        "price": "¥180",
+        "quota": "1500GB/月",
+        "period": "月付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "guangsu",
+    "name": "光速云",
+    "url": "https://mdlky.gsyaff.com/#/?code=V1gaNiqM",
+    "coupons": [
+      {
+        "code": "AMM",
+        "rule": "未注明折扣和适用套餐。"
+      }
+    ],
+    "fields": {
+      "英文名称": "LightSpeed（截图资料）",
+      "品牌ID": "lightspeed",
+      "线路类型": "IPLC 专线 + 隧道中转",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "截图未明确",
+      "IP 类型": "截图未明确",
+      "设备限制": "截图未明确",
+      "客户端": "专属客户端（品牌资料卡）",
+      "退款政策": "特殊商品不支持退款（截图介绍）"
+    },
+    "details": [
+      "年付轻量版59GB/月；月付四档138GB、220GB、450GB、900GB；另有1000GB一次性包及500GB/月定制档。"
+    ],
+    "regions": "香港、日本等；截图未列完整地区及数量。",
+    "rows": [
+      {
+        "id": "guangsu-1",
+        "title": "轻量版",
+        "price": "¥99",
+        "quota": "59GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "guangsu-2",
+        "title": "极速版",
+        "price": "¥23",
+        "quota": "138GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangsu-3",
+        "title": "流光版",
+        "price": "¥34",
+        "quota": "220GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangsu-4",
+        "title": "量子版",
+        "price": "¥68",
+        "quota": "450GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangsu-5",
+        "title": "无界版",
+        "price": "¥130",
+        "quota": "900GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangsu-6",
+        "title": "不限时套餐",
+        "price": "¥680",
+        "quota": "1000GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "guangsu-7",
+        "title": "定制套餐",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "sogo",
+    "name": "Sogo云",
+    "url": "https://wzjc.sogoyunaff.cc/#/?code=Je7ERkqH",
+    "coupons": [
+      {
+        "code": "sogo10000",
+        "rule": "注9折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IEPL 专线，三网 BGP 优化",
+      "协议": "VLESS",
+      "流量倍率": "截图未明确",
+      "速度": "官方描述不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备",
+      "客户端": "自研客户端；不提供订阅链接，第三方客户端兼容性受限",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "提供60GB/月年付小包、150–1100GB/月周期套餐及120GB–1TB一次性流量包。"
+    ],
+    "regions": "香港、台湾、日本、新加坡、美国、韩国等15个国家和地区（截图描述）。",
+    "rows": [
+      {
+        "id": "sogo-1",
+        "title": "小包年付版",
+        "price": "¥98",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "sogo-2",
+        "title": "基础版",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sogo-3",
+        "title": "优选版",
+        "price": "¥45",
+        "quota": "350GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sogo-4",
+        "title": "强化版",
+        "price": "¥80",
+        "quota": "550GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sogo-5",
+        "title": "高阶档",
+        "price": "¥150",
+        "quota": "1.1TB/月（截图OCR待复核）",
+        "period": "月付",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "sogo-6",
+        "title": "基础餐不限时版",
+        "price": "¥120",
+        "quota": "120GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "sogo-7",
+        "title": "优选餐不限时版",
+        "price": "¥220",
+        "quota": "250GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "sogo-8",
+        "title": "强化餐不限时版",
+        "price": "¥450",
+        "quota": "500GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "sogo-9",
+        "title": "至尊餐不限时版",
+        "price": "¥850",
+        "quota": "1TB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "xingdaomeng",
+    "name": "星岛梦",
+    "url": "https://kfccbb.xingdaomeng.com/#/?code=u9hlehtH",
+    "coupons": [
+      {
+        "code": "nmw88s",
+        "rule": "截图标注9折，年付小包不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IEPL 专线",
+      "协议": "Trojan",
+      "流量倍率": "官方描述1倍",
+      "速度": "截图未明确",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备",
+      "客户端": "专属客户端；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期套餐覆盖60GB/月年付小包至1TB/月旗舰档；另提供100GB、300GB、1TB永久流量包。"
+    ],
+    "regions": "香港、台湾、日本、美国、新加坡，并延伸至韩国及东南亚地区（截图描述）。",
+    "rows": [
+      {
+        "id": "xingdaomeng-1",
+        "title": "贴心小包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-2",
+        "title": "超量150G",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-3",
+        "title": "进阶300G",
+        "price": "¥50",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-4",
+        "title": "闪光500G",
+        "price": "¥70",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-5",
+        "title": "旗舰1T版",
+        "price": "¥130",
+        "quota": "1000GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-6",
+        "title": "永久不限时100",
+        "price": "¥100",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-7",
+        "title": "永久不限时300",
+        "price": "¥300",
+        "quota": "300GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "xingdaomeng-8",
+        "title": "永久不限时1TB",
+        "price": "¥600",
+        "quota": "1000GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "ermao",
+    "name": "二猫云",
+    "url": "https://waaa.2maoyunaff.cc/#/?code=BJUrjOwg",
+    "coupons": [],
+    "fields": {
+      "线路类型": "IEPL 专线",
+      "协议": "VLESS",
+      "流量倍率": "截图未明确",
+      "速度": "截图未明确",
+      "IP 类型": "截图未明确",
+      "设备限制": "官方描述不限设备连接数",
+      "客户端": "独家定制客户端（截图介绍）",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "不限时套餐：100GB一次性流量。",
+      "年付小包：60GB/月。",
+      "ARES：月付¥20，130GB/月。",
+      "AGTH：月付¥40，230GB/月。"
+    ],
+    "regions": "香港、日本、美国；截图未显示新加坡节点。",
+    "rows": [
+      {
+        "id": "ermao-1",
+        "title": "不限时套餐",
+        "price": "¥99",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "ermao-2",
+        "title": "年付小包",
+        "price": "¥89",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "ermao-3",
+        "title": "ARES",
+        "price": "¥20",
+        "quota": "130GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "ermao-4",
+        "title": "AGTH",
+        "price": "¥40",
+        "quota": "230GB/月",
+        "period": "月付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "yifan",
+    "name": "一翻云",
+    "url": "https://wzjc.1flyunaff.cc/#/?code=5MAi5dms",
+    "coupons": [
+      {
+        "code": "1FLYYUN",
+        "rule": "截图标注9折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IEPL 物理专线",
+      "协议": "Hysteria 2、VLESS-Reality、Shadowsocks",
+      "流量倍率": "截图未明确",
+      "速度": "官方描述单节点2Gbps",
+      "IP 类型": "原生住宅 IP（官方资料描述）",
+      "设备限制": "官方描述不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "年付小包每月60GB；月付档依次150GB、350GB、600GB及约1.2TB。截图介绍另提及永久不过期的一次性流量包，但本轮可辨认价格表未完整显示对应档位，待补证。"
+    ],
+    "regions": "香港、日本、美国、新加坡、台湾。",
+    "rows": [
+      {
+        "id": "yifan-1",
+        "title": "年付小包",
+        "price": "¥98",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "yifan-2",
+        "title": "轻享版",
+        "price": "¥20",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yifan-3",
+        "title": "舒享版",
+        "price": "¥35",
+        "quota": "350GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yifan-4",
+        "title": "尊享版",
+        "price": "¥55",
+        "quota": "600GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yifan-5",
+        "title": "极致版",
+        "price": "¥95",
+        "quota": "约1.2TB/月（截图OCR待复核）",
+        "period": "月付",
+        "reason": "原图待复核"
+      }
+    ]
+  },
+  {
+    "id": "muguang",
+    "name": "暮光加速",
+    "url": "https://varnexa.twilightaff.com/#/?code=llbRhVlt",
+    "coupons": [
+      {
+        "code": "mm88",
+        "rule": "标注8折，年包不适用。"
+      }
+    ],
+    "fields": {
+      "线路类型": "BGP智能调度、专线级出口（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "截图未明确",
+      "IP 类型": "截图未明确",
+      "设备限制": "支持多设备同时在线（截图描述）",
+      "客户端": "专属客户端；截图称不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期套餐覆盖120GB至1500GB/月；另有150GB、400GB、800GB一次性包，以及500GB/月独享定制节点。"
+    ],
+    "regions": "截图未提供完整节点清单。",
+    "rows": [
+      {
+        "id": "muguang-1",
+        "title": "基础版",
+        "price": "¥20",
+        "quota": "120GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "muguang-2",
+        "title": "进阶版",
+        "price": "¥40",
+        "quota": "240GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "muguang-3",
+        "title": "高阶版",
+        "price": "¥100",
+        "quota": "700GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "muguang-4",
+        "title": "旗舰版",
+        "price": "¥180",
+        "quota": "1500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "muguang-5",
+        "title": "年付轻量版",
+        "price": "¥109",
+        "quota": "截图识别为每月约70GB，待复核",
+        "period": "年付",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "muguang-6",
+        "title": "不限时轻量包",
+        "price": "¥219",
+        "quota": "150GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "muguang-7",
+        "title": "不限时标准包",
+        "price": "¥529",
+        "quota": "400GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "muguang-8",
+        "title": "不限时大容量包",
+        "price": "¥959",
+        "quota": "800GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "muguang-9",
+        "title": "独享私人定制节点",
+        "price": "¥600",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "quanqiu",
+    "name": "全球云",
+    "url": "https://sswdh.gcvipaff.com/#/?code=cB4xdWBt",
+    "coupons": [
+      {
+        "code": "988",
+        "rule": "（截图识别）；标注8折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IPLC/IEPL专线中转（截图描述）",
+      "协议": "Trojan、Shadowsocks",
+      "流量倍率": "截图未明确",
+      "速度": "官方资料提及2Gbps+带宽资源",
+      "IP 类型": "截图未明确",
+      "设备限制": "专属客户端登录使用",
+      "客户端": "专属客户端；不需要配置订阅",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期套餐覆盖59GB/月年付至1500GB/月；一次性流量包为100GB、400GB、800GB；另有500GB/月私人专线节点。"
+    ],
+    "regions": "截图称全球60多个节点；具体地区清单未完整显示。",
+    "rows": [
+      {
+        "id": "quanqiu-1",
+        "title": "BGP智能优化不限时轻量包",
+        "price": "¥100",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-2",
+        "title": "BGP智能优化不限时标准包",
+        "price": "¥360",
+        "quota": "400GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-3",
+        "title": "BGP智能优化不限时大容量包",
+        "price": "¥700",
+        "quota": "800GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-4",
+        "title": "轻量版",
+        "price": "¥99",
+        "quota": "59GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-5",
+        "title": "BGP智能优化入门方案",
+        "price": "¥20",
+        "quota": "120GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-6",
+        "title": "BGP智能优化进阶方案",
+        "price": "¥40",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-7",
+        "title": "BGP智能优化高端方案",
+        "price": "¥100",
+        "quota": "700GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-8",
+        "title": "BGP智能优化商业方案",
+        "price": "¥180",
+        "quota": "1500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "quanqiu-9",
+        "title": "独享私人专线节点",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "yinxingren",
+    "name": "隐形人",
+    "url": "https://varnexa.invisibleaff.com/#/?code=FB8Iexpc",
+    "coupons": [
+      {
+        "code": "moonse",
+        "rule": "截图标注8折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "企业级 IPLC 专线直连",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "官方称晚高峰稳定、支持4K/8K流媒体",
+      "IP 类型": "截图未明确",
+      "设备限制": "设备数量以套餐为准（截图介绍）",
+      "客户端": "自带客户端；不提供订阅链接",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "提供80GB/月年付小包、144GB至1.6TB/月周期档、500GB/月定制档及160GB、420GB、1TB一次性流量包。"
+    ],
+    "regions": "香港、日本、美国、新加坡、台湾。",
+    "rows": [
+      {
+        "id": "yinxingren-1",
+        "title": "星耀风暴365天",
+        "price": "¥109",
+        "quota": "80GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-2",
+        "title": "白银纪元",
+        "price": "¥24",
+        "quota": "144GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-3",
+        "title": "黄金序列",
+        "price": "¥48",
+        "quota": "360GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-4",
+        "title": "HESS",
+        "price": "¥105",
+        "quota": "750GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-5",
+        "title": "ESR",
+        "price": "¥185",
+        "quota": "1.6TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-6",
+        "title": "王者定制版",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      },
+      {
+        "id": "yinxingren-7",
+        "title": "一次性小流量包",
+        "price": "¥229",
+        "quota": "160GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-8",
+        "title": "一次性标准流量包",
+        "price": "¥549",
+        "quota": "420GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yinxingren-9",
+        "title": "一次性精英流量包",
+        "price": "¥1199",
+        "quota": "1TB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "dalaoyun",
+    "name": "大佬云",
+    "url": "https://a01vipaff.dalaoyunaff.com/#/?code=idILmFfa",
+    "coupons": [
+      {
+        "code": "dly88",
+        "rule": "8折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IEPL专线直连",
+      "协议": "截图未明确",
+      "流量倍率": "官方承诺全节点1倍率",
+      "速度": "官方承诺晚高峰不限速",
+      "IP 类型": "官方称原生IP",
+      "设备限制": "官方描述不限设备数量",
+      "客户端": "自带客户端；不提供订阅链接",
+      "退款政策": "截图未明确",
+      "支付方式": "支付宝（截图介绍）"
+    },
+    "details": [
+      "起步档：约¥19.99/月，150GB/月（截图介绍）。",
+      "其余套餐：本轮截图未完整提供，待补充官方套餐卡片。"
+    ],
+    "regions": "香港、台湾、日本、韩国、美国、新加坡。",
+    "rows": [
+      {
+        "id": "dalaoyun-1",
+        "title": "起步档",
+        "price": "约¥19.99",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": "原图待复核"
+      }
+    ]
+  },
+  {
+    "id": "kuaili",
+    "name": "快狸",
+    "url": "https://work.kuailicloud.cc/#/?code=C0PFl2nJ",
+    "coupons": [],
+    "fields": {
+      "线路类型": "全 IEPL 专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点x1",
+      "速度": "截图标注晚高峰不降速；单节点最高2.5Gbps（官方描述）",
+      "IP 类型": "原生IP（官方描述）",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "月狸月付小套餐：月付¥15，截图显示66GB/月。",
+      "小狸基础版：月付¥22，150GB/月。",
+      "灵狸标准版：月付¥35，300GB/月。",
+      "天狸顶配版：月付¥130，1000GB/月。",
+      "狸王永久不限时：一次性¥99，100GB，不自动重置。",
+      "森狸年付小套餐：一次性支付¥120，获得一年服务，每30天自动刷新66GB/月。"
+    ],
+    "regions": "截图可辨认香港×20、台湾×10、日本×10、新加坡×10、美国×10等；其余节点待核实。",
+    "rows": [
+      {
+        "id": "kuaili-1",
+        "title": "月狸月付小套餐",
+        "price": "¥15",
+        "quota": "66GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuaili-2",
+        "title": "小狸基础版",
+        "price": "¥22",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuaili-3",
+        "title": "灵狸标准版",
+        "price": "¥35",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuaili-4",
+        "title": "天狸顶配版",
+        "price": "¥130",
+        "quota": "1000GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "kuaili-5",
+        "title": "狸王永久不限时套餐",
+        "price": "¥99",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "kuaili-6",
+        "title": "森狸年付小套餐",
+        "price": "¥120",
+        "quota": "66GB/月",
+        "period": "年付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "liulian",
+    "name": "榴莲云",
+    "url": "https://a01vipaff.liulianyunaff.com/#/?code=n0zjGxBM",
+    "coupons": [],
+    "fields": {
+      "线路类型": "全 IPLC 专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点x1",
+      "速度": "官方描述晚高峰不降速，单节点峰值最高2.5Gbps",
+      "IP 类型": "原生IP（截图描述）",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "金桔小包：年付¥96，每月60GB。",
+      "小榴莲：月付¥24，每月140GB。",
+      "好榴莲：月付¥40，每月260GB。",
+      "猫山王：月付¥60，每月420GB。",
+      "大流量档：截图显示约1000GB/月、月付¥100，具体卡片名称需复核。",
+      "一次性包：100GB¥99、500GB¥498，长期有效、用完为止。"
+    ],
+    "regions": "香港、台湾、日本、新加坡、美国等（截图描述）；数量未明确。",
+    "rows": [
+      {
+        "id": "liulian-1",
+        "title": "金桔小包年付特惠版",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "liulian-2",
+        "title": "小榴莲",
+        "price": "¥24",
+        "quota": "140GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "liulian-3",
+        "title": "好榴莲",
+        "price": "¥40",
+        "quota": "260GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "liulian-4",
+        "title": "猫山王",
+        "price": "¥60",
+        "quota": "420GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "liulian-5",
+        "title": "大流量档",
+        "price": "¥100",
+        "quota": "约1000GB/月",
+        "period": "月付，截图需复核",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "liulian-6",
+        "title": "一次性流量包",
+        "price": "¥99",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "liulian-7",
+        "title": "一次性流量包",
+        "price": "¥498",
+        "quota": "500GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "shandianshu",
+    "name": "闪电鼠",
+    "url": "https://a01vipaff.shandianshuaff.com/#/?code=w4SiAP9N",
+    "coupons": [],
+    "fields": {
+      "线路类型": "IEPL专线直连（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点x1",
+      "速度": "截图描述智能优选路由、单节点最高2.5Gbps；不限速",
+      "IP 类型": "原生IP（截图描述）",
+      "设备限制": "不限设备，同时在线",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "年付小包：60GB/月，年付¥96。",
+      "性价比包：100GB/月，月付¥19.88。",
+      "基础包：150GB/月，月付¥24.88。",
+      "进阶包：250GB/月，月付¥38.88。",
+      "尊享包：500GB/月，月付¥68.88。",
+      "一次性包：截图显示200GB¥198、500GB¥468；永久有效，用完为止（截图描述）。"
+    ],
+    "regions": "香港、台湾、日本、新加坡、美国及欧洲等热门地区（截图描述）。",
+    "rows": [
+      {
+        "id": "shandianshu-1",
+        "title": "年付小包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "shandianshu-2",
+        "title": "性价比包",
+        "price": "¥19.88",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shandianshu-3",
+        "title": "基础包",
+        "price": "¥24.88",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shandianshu-4",
+        "title": "进阶包",
+        "price": "¥38.88",
+        "quota": "250GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shandianshu-5",
+        "title": "尊享包",
+        "price": "¥68.88",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shandianshu-6",
+        "title": "一次性流量包",
+        "price": "¥198",
+        "quota": "200GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "shandianshu-7",
+        "title": "一次性流量包",
+        "price": "¥468",
+        "quota": "500GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "huanqiuti",
+    "name": "环球梯",
+    "url": "https://a01vipaff.huanqiutiaff.com/#/?code=y6dhTRFx",
+    "coupons": [],
+    "fields": {
+      "线路类型": "截图未明确",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "截图未明确",
+      "IP 类型": "截图未明确",
+      "设备限制": "部分套餐截图描述支持多设备并发，具体限制待核实",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期套餐覆盖60GB/月年付至1200GB/月；一次性包截图可辨认约80GB、400GB、650GB，具体小包流量需复核。"
+    ],
+    "regions": "截图未完整显示。",
+    "rows": [
+      {
+        "id": "huanqiuti-1",
+        "title": "环球学生套餐",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-2",
+        "title": "环球轻享",
+        "price": "¥19",
+        "quota": "120GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-3",
+        "title": "环球畅游",
+        "price": "¥39",
+        "quota": "240GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-4",
+        "title": "环球进阶",
+        "price": "¥52",
+        "quota": "420GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-5",
+        "title": "环球尊享",
+        "price": "¥69",
+        "quota": "600GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-6",
+        "title": "环球高阶档",
+        "price": "¥128",
+        "quota": "1200GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-7",
+        "title": "永久流量包",
+        "price": "¥86",
+        "quota": "约80GB",
+        "period": "一次性，截图待复核",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "huanqiuti-8",
+        "title": "永久流量包",
+        "price": "¥299",
+        "quota": "400GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "huanqiuti-9",
+        "title": "环球海量包",
+        "price": "¥458",
+        "quota": "650GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "shenxing",
+    "name": "神行",
+    "url": "https://a01vipaff.shenxingaff.com/#/?code=sb7gf05b",
+    "coupons": [
+      {
+        "code": "yjx888",
+        "rule": "截图标注8折，部分档位折扣及首单价需以后台核实。两家品牌列出相同代码，请分别核对。"
+      }
+    ],
+    "fields": {
+      "线路类型": "BGP三网优化（截图描述）",
+      "协议": "VLESS（截图描述）",
+      "流量倍率": "全节点x1",
+      "速度": "官方描述晚高峰不降速",
+      "IP 类型": "截图未明确",
+      "设备限制": "不限设备连接数",
+      "节点数量": "50+",
+      "退款政策": "截图明确“不接受退款服务”",
+      "客户端": "截图未明确"
+    },
+    "details": [
+      "性价比包：100GB/月，月付¥19.88；季付¥53.88、半年付¥101.88、年付¥190.88（截图列出的折扣价）。",
+      "基础包：150GB/月，月付¥24.88；季付¥67.88、半年付¥126.88、年付¥238.88。",
+      "进阶包：300GB/月，月付¥38.88；季付¥104.88、半年付¥198.88、年付¥373.88。",
+      "尊享包：666GB/月，月付¥68.88；季付¥185.88、半年付¥351.88、年付¥661.88。",
+      "顶配包：月付¥99，流量截图OCR不清。",
+      "年付小包：60GB/月，年付¥96。",
+      "不限时包：截图列出100GB、约333GB、约555GB等一次性档位，具体售价需回查完整卡片。"
+    ],
+    "regions": "香港×20、台湾×10、日本×10、新加坡×10，另有其他地区节点；截图显示节点总数50+。",
+    "rows": [
+      {
+        "id": "shenxing-1",
+        "title": "性价比包",
+        "price": "¥19.88",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shenxing-2",
+        "title": "基础包",
+        "price": "¥24.88",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shenxing-3",
+        "title": "进阶包",
+        "price": "¥38.88",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shenxing-4",
+        "title": "尊享包",
+        "price": "¥68.88",
+        "quota": "666GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "shenxing-5",
+        "title": "顶配包",
+        "price": "¥99",
+        "quota": "约1000GB/月",
+        "period": "月付，截图待复核",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "shenxing-6",
+        "title": "年付小包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "shenxing-7",
+        "title": "不限时包",
+        "price": "截图有多档",
+        "quota": "100GB、约333GB、约555GB等",
+        "period": "一次性",
+        "reason": "原图待复核"
+      }
+    ]
+  },
+  {
+    "id": "yunjiexian",
+    "name": "云界线",
+    "url": "https://a01vipaff.yunjiexianaff.com/#/?code=VhWwFlMr",
+    "coupons": [
+      {
+        "code": "yjx888",
+        "rule": "截图标注8折，首单优惠价格需复核。两家品牌列出相同代码，请分别核对。"
+      }
+    ],
+    "fields": {
+      "线路类型": "BGP+IEPL高速专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点x1（截图描述）",
+      "速度": "截图描述不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "不限设备（截图卡片）",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "截图展示年付、月付与一次性流量包。部分卡片价格和流量在截图中存在裁切，特别是38.88元档与68.88元档，需以后台复核。"
+    ],
+    "regions": "截图可辨认香港、台湾、日本、新加坡、美国及欧洲等；具体节点数量未明确。",
+    "rows": [
+      {
+        "id": "yunjiexian-1",
+        "title": "年付小包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-2",
+        "title": "基础套餐",
+        "price": "¥19.88",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-3",
+        "title": "基础/标准档",
+        "price": "¥24.88",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-4",
+        "title": "进阶档",
+        "price": "¥38.88",
+        "quota": "约300GB/月",
+        "period": "月付，截图待复核",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "yunjiexian-5",
+        "title": "专业/旗舰档",
+        "price": "¥68.88",
+        "quota": "520GB/月",
+        "period": "月付",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "yunjiexian-6",
+        "title": "轻量一次性包",
+        "price": "¥48.88",
+        "quota": "50GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-7",
+        "title": "一次性包",
+        "price": "¥98.88",
+        "quota": "100GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-8",
+        "title": "一次性包",
+        "price": "¥199",
+        "quota": "200GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-9",
+        "title": "一次性包",
+        "price": "¥499",
+        "quota": "400GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-10",
+        "title": "一次性包",
+        "price": "¥899",
+        "quota": "800GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yunjiexian-11",
+        "title": "私人定制专线",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "yuzhou",
+    "name": "宇宙云",
+    "url": "https://wzjc.yuzoucloud.cc/#/?code=50k7pq4E",
+    "coupons": [],
+    "fields": {
+      "线路类型": "截图未明确",
+      "协议": "截图未明确",
+      "流量倍率": "截图未明确",
+      "速度": "截图标注不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "截图标注不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "星云年付小包：60GB/月，年付¥96。",
+      "行星基础版：160GB/月，月付¥25。",
+      "恒星标准版：300GB/月，月付¥50。",
+      "轮椅专业版：700GB/月，月付¥100。",
+      "旗舰版：截图价格¥200/月，流量截图出现1500GB/月，需复核。",
+      "不限时包：120GB¥110、240GB¥220，一次性购买。",
+      "家宽定制：¥600，需联系客服确认节点与线路部署。"
+    ],
+    "regions": "截图描述70+节点，覆盖地区未完整显示。",
+    "rows": [
+      {
+        "id": "yuzhou-1",
+        "title": "星云年付小包",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "yuzhou-2",
+        "title": "行星基础版",
+        "price": "¥25",
+        "quota": "160GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yuzhou-3",
+        "title": "恒星标准版",
+        "price": "¥50",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yuzhou-4",
+        "title": "轮椅专业版/Cosmos Plan",
+        "price": "¥100",
+        "quota": "700GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "yuzhou-5",
+        "title": "宇宙云旗舰版",
+        "price": "¥200",
+        "quota": "1500GB/月",
+        "period": "月付",
+        "reason": "原图待复核"
+      },
+      {
+        "id": "yuzhou-6",
+        "title": "行星基础版不限时",
+        "price": "¥110",
+        "quota": "120GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yuzhou-7",
+        "title": "恒星标准版不限时",
+        "price": "¥220",
+        "quota": "240GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "yuzhou-8",
+        "title": "宇宙云家宽定制套餐",
+        "price": "¥600",
+        "quota": "按定制",
+        "period": "一次性/定制，截图显示一次性价格",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "flyv",
+    "name": "飞V",
+    "url": "https://varnexa.flyvaff.com/#/?code=4WuFiDyC",
+    "coupons": [],
+    "fields": {
+      "线路类型": "截图未明确",
+      "协议": "截图未明确",
+      "流量倍率": "截图标注全节点x1",
+      "速度": "截图标注不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "截图标注不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "提供年付小包、150GB至1.8TB月付档，以及130GB、380GB、600GB永久流量包；另有500GB/月原创IP独享专线。"
+    ],
+    "regions": "截图未完整列出。",
+    "rows": [
+      {
+        "id": "flyv-1",
+        "title": "65GB超值畅连套餐",
+        "price": "¥99",
+        "quota": "65GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "flyv-2",
+        "title": "150GB畅享全能套餐",
+        "price": "¥25",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "flyv-3",
+        "title": "380GB旗舰尊享套餐",
+        "price": "¥50",
+        "quota": "380GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "flyv-4",
+        "title": "800GB黑钻至尊套餐",
+        "price": "¥110",
+        "quota": "800GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "flyv-5",
+        "title": "1.8TB企业至尊套餐",
+        "price": "¥190",
+        "quota": "1.8TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "flyv-6",
+        "title": "130GB永久畅享套餐",
+        "price": "¥189",
+        "quota": "130GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "flyv-7",
+        "title": "380GB永久尊享套餐",
+        "price": "¥479",
+        "quota": "380GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "flyv-8",
+        "title": "600GB永久旗舰套餐",
+        "price": "¥799",
+        "quota": "600GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "flyv-9",
+        "title": "500GB原创IP独享黄金专线",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "tizi",
+    "name": "梯子云",
+    "url": "https://varnexa.ladderaff.com/#/?code=YbZWtcH5",
+    "coupons": [],
+    "fields": {
+      "线路类型": "IEPL专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "截图标注全节点x1",
+      "速度": "截图标注不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期档覆盖60GB/月年付、125GB、350GB、750GB及1.6TB月付；另有120GB、350GB、700GB一次性流量包及500GB/月私人定制线路。"
+    ],
+    "regions": "截图描述节点地区覆盖多个国家和地区；完整名单及数量未显示。",
+    "rows": [
+      {
+        "id": "tizi-1",
+        "title": "天梯随行年度保活方案",
+        "price": "¥89",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "tizi-2",
+        "title": "初阶网络·基础视界",
+        "price": "¥25",
+        "quota": "125GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "tizi-3",
+        "title": "中阶加速·极清多线",
+        "price": "¥60",
+        "quota": "350GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "tizi-4",
+        "title": "高阶专线·全球智联",
+        "price": "¥110",
+        "quota": "750GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "tizi-5",
+        "title": "顶阶商业·全球骨干",
+        "price": "¥190",
+        "quota": "1.6TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "tizi-6",
+        "title": "云买断永不限时轻量包",
+        "price": "¥169",
+        "quota": "120GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "tizi-7",
+        "title": "云买断永不限时标准包",
+        "price": "¥449",
+        "quota": "350GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "tizi-8",
+        "title": "云买断永不限时精英包",
+        "price": "¥849",
+        "quota": "700GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "tizi-9",
+        "title": "云端独享私人定制专线",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "lingdong",
+    "name": "灵动云",
+    "url": "https://varnexa.lingdongaff.com/#/?code=F7UxEXaY",
+    "coupons": [],
+    "fields": {
+      "线路类型": "IEPL优化线路（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "截图描述1倍",
+      "速度": "截图标注不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期套餐覆盖70GB/月年付、100GB至1.5TB月付；一次性包150GB、400GB、800GB；另有500GB/月私人定制专线。"
+    ],
+    "regions": "香港、台湾、日本、新加坡、美国等（截图描述）。",
+    "rows": [
+      {
+        "id": "lingdong-1",
+        "title": "灵动·拂风",
+        "price": "¥20",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-2",
+        "title": "灵动·驾浪",
+        "price": "¥50",
+        "quota": "300GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-3",
+        "title": "灵动·破晓",
+        "price": "¥100",
+        "quota": "700GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-4",
+        "title": "灵动·凌霄/凌雷",
+        "price": "¥180",
+        "quota": "1.5TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-5",
+        "title": "灵动·穿云",
+        "price": "¥99",
+        "quota": "70GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-6",
+        "title": "灵动·闲云小流量包",
+        "price": "¥199",
+        "quota": "150GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-7",
+        "title": "永久流量包",
+        "price": "¥499",
+        "quota": "400GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-8",
+        "title": "永久流量包",
+        "price": "¥899",
+        "quota": "800GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "lingdong-9",
+        "title": "云端独享私人定制专线",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "sujie",
+    "name": "速界",
+    "url": "https://work.speedworldaff.cc/#/?code=4LSDv7Qw",
+    "coupons": [],
+    "fields": {
+      "线路类型": "全 IPLC 专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点x1",
+      "速度": "官方标注不限速、单节点最高2.5Gbps",
+      "IP 类型": "截图未明确",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "单月试用：50GB/月，月付¥15。",
+      "限时年付：70GB/月，年付¥90。",
+      "极速版：130GB/月，月付¥25。",
+      "超速版：260GB/月，月付¥50。",
+      "光速版：550GB/月，月付¥99。",
+      "跃迁版：1TB/月，月付¥200。",
+      "截图说明周期档支持月付、季付、半年付、年付选项，实际折扣金额未完整显示。"
+    ],
+    "regions": "截图未完整列出。",
+    "rows": [
+      {
+        "id": "sujie-1",
+        "title": "单月试用小包",
+        "price": "¥15",
+        "quota": "50GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sujie-2",
+        "title": "限时年付",
+        "price": "¥90",
+        "quota": "70GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "sujie-3",
+        "title": "极速版",
+        "price": "¥25",
+        "quota": "130GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sujie-4",
+        "title": "超速版",
+        "price": "¥50",
+        "quota": "260GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sujie-5",
+        "title": "光速版",
+        "price": "¥99",
+        "quota": "550GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "sujie-6",
+        "title": "跃迁版",
+        "price": "¥200",
+        "quota": "1TB/月",
+        "period": "月付",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "guangnian",
+    "name": "光年梯",
+    "url": "https://ggmq.gntaff.com/#/?code=PGWKvyWl",
+    "coupons": [],
+    "fields": {
+      "线路类型": "全程IPLC专线（截图描述）",
+      "协议": "截图未明确",
+      "流量倍率": "全节点x1",
+      "速度": "截图标注晚高峰不限速，单节点最高2.5Gbps",
+      "IP 类型": "原生IP（截图描述）",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "月付档110GB、220GB、450GB、900GB；年付档50GB/月；一次性包200GB¥89；另有500GB/月私人专线。"
+    ],
+    "regions": "香港、台湾、日本、新加坡、马来西亚、美国等；截图未给出节点数量。",
+    "rows": [
+      {
+        "id": "guangnian-1",
+        "title": "长期有效不限时套餐",
+        "price": "¥89",
+        "quota": "200GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "guangnian-2",
+        "title": "年付限时套餐",
+        "price": "¥89",
+        "quota": "50GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "guangnian-3",
+        "title": "光年梯入门版",
+        "price": "¥18",
+        "quota": "110GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangnian-4",
+        "title": "光年梯晋级版",
+        "price": "¥34",
+        "quota": "220GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangnian-5",
+        "title": "光年梯专业版",
+        "price": "¥68",
+        "quota": "450GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangnian-6",
+        "title": "光年梯至尊版",
+        "price": "¥130",
+        "quota": "900GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "guangnian-7",
+        "title": "独享私人专线节点",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "langwang",
+    "name": "浪网",
+    "url": "https://varnexa.wavenetaff.com/#/?code=wd3PC2Dd",
+    "coupons": [],
+    "fields": {
+      "线路类型": "截图描述BGP多线路智能调度+专线级出口",
+      "协议": "截图未明确",
+      "流量倍率": "截图描述全节点x1",
+      "速度": "截图描述不限速",
+      "IP 类型": "截图未明确",
+      "设备限制": "不限设备",
+      "客户端": "截图未明确",
+      "退款政策": "截图未明确"
+    },
+    "details": [
+      "周期套餐覆盖80GB/月年付至2TB/月；一次性流量包覆盖180GB、450GB、900GB；另有500GB/月定制线路。"
+    ],
+    "regions": "截图提及香港、台湾、日本、新加坡、美国等，具体节点数量未明确。",
+    "rows": [
+      {
+        "id": "langwang-1",
+        "title": "年付标准",
+        "price": "¥119",
+        "quota": "80GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "langwang-2",
+        "title": "入门",
+        "price": "¥30",
+        "quota": "150GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "langwang-3",
+        "title": "进阶",
+        "price": "¥70",
+        "quota": "400GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "langwang-4",
+        "title": "高",
+        "price": "¥120",
+        "quota": "800GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "langwang-5",
+        "title": "商业",
+        "price": "¥200",
+        "quota": "2TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "langwang-6",
+        "title": "小流量包",
+        "price": "¥239",
+        "quota": "180GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "langwang-7",
+        "title": "标准流量包",
+        "price": "¥569",
+        "quota": "450GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "langwang-8",
+        "title": "精英流量包",
+        "price": "¥1099",
+        "quota": "900GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "langwang-9",
+        "title": "定制线路包",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  },
+  {
+    "id": "bianyuan",
+    "name": "边缘节点",
+    "url": "https://erfdd.lonka.click/#/?code=KdpRYr5Q",
+    "coupons": [
+      {
+        "code": "by668",
+        "rule": "仅极界·标准套餐。原文写作“78折”，含义待核。"
+      },
+      {
+        "code": "xk808",
+        "rule": "极界·专享、进阶、高级、极限及限时年付小包，资料标注 8 折。"
+      }
+    ],
+    "fields": {
+      "线路类型": "IPLC 国际专线",
+      "节点倍率": "全节点 1 倍倍率",
+      "最高线路速率": "最高 2.5Gbps",
+      "IP 类型": "原生 IP 线路",
+      "设备限制": "不限制设备连接数量",
+      "流媒体支持": "Netflix、Disney+",
+      "AI 服务": "ChatGPT",
+      "社交平台": "TikTok",
+      "网络优化": "智能流量分配与路由优化"
+    },
+    "details": [
+      "体验小包资料标注暂无优惠。专享、进阶、高级、极限四档另列长期优惠。原文分别为“年付85折、两年付8折、三年付75折”。数字写法有歧义，各期实付与叠加规则须在结算时核实。"
+    ],
+    "regions": "未列地区清单",
+    "rows": [
+      {
+        "id": "bianyuan-1",
+        "title": "限时体验月付小包",
+        "price": "¥15",
+        "quota": "50GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "bianyuan-2",
+        "title": "极界·标准套餐",
+        "price": "¥23.50 起",
+        "quota": "120GB/月",
+        "period": "月付及长期套餐",
+        "reason": "仅有起价"
+      },
+      {
+        "id": "bianyuan-3",
+        "title": "极界·专享套餐",
+        "price": "¥35 起",
+        "quota": "200GB/月",
+        "period": "月付及长期套餐",
+        "reason": "仅有起价"
+      },
+      {
+        "id": "bianyuan-4",
+        "title": "极界·进阶套餐",
+        "price": "¥50 起",
+        "quota": "250GB/月",
+        "period": "月付及长期套餐",
+        "reason": "仅有起价"
+      },
+      {
+        "id": "bianyuan-5",
+        "title": "极界·高级套餐",
+        "price": "¥100 起",
+        "quota": "499GB/月",
+        "period": "月付及长期套餐",
+        "reason": "仅有起价"
+      },
+      {
+        "id": "bianyuan-6",
+        "title": "极界·极限套餐",
+        "price": "¥200 起",
+        "quota": "1TB/月",
+        "period": "月付及长期套餐",
+        "reason": "仅有起价"
+      },
+      {
+        "id": "bianyuan-7",
+        "title": "限时年付小包",
+        "price": "¥89",
+        "quota": "45GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "bianyuan-8",
+        "title": "企业级加宽定制",
+        "price": "¥680 起/年",
+        "quota": "500GB起/可定制",
+        "period": "企业定制",
+        "reason": "定制条款待核"
+      },
+      {
+        "id": "bianyuan-9",
+        "title": "永久不限时200G",
+        "price": "¥168",
+        "quota": "200GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "bianyuan-10",
+        "title": "永久不限时450G",
+        "price": "¥299",
+        "quota": "450GB",
+        "period": "一次性",
+        "reason": ""
+      }
+    ]
+  },
+  {
+    "id": "jilian",
+    "name": "极连云",
+    "url": "https://kdjhao.jlyvipaff.com/#/?code=CujGkODF",
+    "coupons": [],
+    "fields": {
+      "线路类型": "IPLC专线",
+      "协议": "截图未明确",
+      "流量倍率": "全部节点1倍",
+      "速度": "官方标注不限速",
+      "IP 类型": "原生IP（官方资料描述）",
+      "退款政策": "不接受退款",
+      "设备限制": "不限同时使用客户端数量"
+    },
+    "details": [
+      "限时年付套餐体验：¥96/年，60GB/月，每30天自动更新；全IPLC；单节点最高2.5Gbps（官方资料）；支持ChatGPT、TikTok；不限同时使用客户端数量。",
+      "基础套餐：¥18/月，100GB/月；全IPLC；原生IP（官方描述）；支持ChatGPT、TikTok；不限同时使用客户端数量；每30天自动更新。",
+      "进阶套餐：¥32/月，200GB/月；优化带宽调度、晚高峰低拥塞（官方描述）；全IPLC；单节点最高2.5Gbps；不限设备。",
+      "旗舰套餐：¥61/月，500GB/月；全IPLC；带宽更高；支持ChatGPT、TikTok；不限设备。",
+      "尊享套餐：¥122/月，1TB/月；全IPLC；官方标注最高2.5Gbps；原生IP（官方描述）；不限设备。",
+      "不限时套餐（限量）：¥168，200GB，一次性购买，不自动重置；支持手动重置，重置费用为原价90%，即¥151.20。",
+      "不限时套餐：¥399，600GB，一次性购买，不自动重置；支持手动重置，重置费用为原价90%，即¥359.10。",
+      "企业定制套餐：¥680/月，500GB/月；专属定制节点、独立公网IP、独立带宽资源、专人维护；支持香港、日本、美国、新加坡等地区；提供一对一技术支持。"
+    ],
+    "regions": "香港×20、台湾×10、日本×10、新加坡×10、马来西亚×10、美国×10、泰国×1、德国×1、法国×1、英国×1、土耳其×1、韩国×1",
+    "rows": [
+      {
+        "id": "jilian-1",
+        "title": "限时年付套餐体验",
+        "price": "¥96",
+        "quota": "60GB/月",
+        "period": "年付",
+        "reason": ""
+      },
+      {
+        "id": "jilian-2",
+        "title": "极连云·基础套餐",
+        "price": "¥18",
+        "quota": "100GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "jilian-3",
+        "title": "极连云·进阶套餐",
+        "price": "¥32",
+        "quota": "200GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "jilian-4",
+        "title": "极连云·旗舰套餐",
+        "price": "¥61",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "jilian-5",
+        "title": "极连云·尊享套餐",
+        "price": "¥122",
+        "quota": "1TB/月",
+        "period": "月付",
+        "reason": ""
+      },
+      {
+        "id": "jilian-6",
+        "title": "极连云·不限时套餐（限量购买）",
+        "price": "¥168",
+        "quota": "200GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "jilian-7",
+        "title": "极连云·不限时套餐",
+        "price": "¥399",
+        "quota": "600GB",
+        "period": "一次性",
+        "reason": ""
+      },
+      {
+        "id": "jilian-8",
+        "title": "极连云·企业定制套餐",
+        "price": "¥680",
+        "quota": "500GB/月",
+        "period": "月付",
+        "reason": "定制条款待核"
+      }
+    ]
+  }
+]

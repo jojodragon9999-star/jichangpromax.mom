@@ -1,0 +1,2246 @@
+{
+  "brands": [
+    {
+      "id": "kexinyun",
+      "name": "可信云",
+      "devices": "不限设备，多设备同时在线"
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "devices": "不限客户端及设备数量"
+    },
+    {
+      "id": "weifeng",
+      "name": "微风网络",
+      "devices": "专属客户端使用；截图未明确并发数量"
+    },
+    {
+      "id": "wuyou",
+      "name": "无忧链接",
+      "devices": "官方描述不限设备数量"
+    },
+    {
+      "id": "shanyue",
+      "name": "闪跃",
+      "devices": "专属客户端使用；具体并发数量截图未明确"
+    },
+    {
+      "id": "lingmao",
+      "name": "灵猫网络",
+      "devices": "官方描述不限设备"
+    },
+    {
+      "id": "kuajie",
+      "name": "跨界云",
+      "devices": "截图未明确"
+    },
+    {
+      "id": "feimao",
+      "name": "飞猫云",
+      "devices": "截图未明确"
+    },
+    {
+      "id": "weitu",
+      "name": "唯兔云",
+      "devices": "官方描述不限设备连接"
+    },
+    {
+      "id": "u1s1",
+      "name": "U1S1",
+      "devices": "官方描述不限设备同时连接"
+    },
+    {
+      "id": "guangsu",
+      "name": "光速云",
+      "devices": "截图未明确"
+    },
+    {
+      "id": "sogo",
+      "name": "Sogo云",
+      "devices": "官方描述不限设备"
+    },
+    {
+      "id": "xingdaomeng",
+      "name": "星岛梦",
+      "devices": "官方描述不限设备"
+    },
+    {
+      "id": "ermao",
+      "name": "二猫云",
+      "devices": "官方描述不限设备连接数"
+    },
+    {
+      "id": "yifan",
+      "name": "一翻云",
+      "devices": "官方描述不限设备"
+    },
+    {
+      "id": "muguang",
+      "name": "暮光加速",
+      "devices": "支持多设备同时在线（截图描述）"
+    },
+    {
+      "id": "quanqiu",
+      "name": "全球云",
+      "devices": "专属客户端登录使用"
+    },
+    {
+      "id": "yinxingren",
+      "name": "隐形人",
+      "devices": "设备数量以套餐为准（截图介绍）"
+    },
+    {
+      "id": "dalaoyun",
+      "name": "大佬云",
+      "devices": "官方描述不限设备数量"
+    },
+    {
+      "id": "kuaili",
+      "name": "快狸",
+      "devices": "不限设备"
+    },
+    {
+      "id": "liulian",
+      "name": "榴莲云",
+      "devices": "不限设备"
+    },
+    {
+      "id": "shandianshu",
+      "name": "闪电鼠",
+      "devices": "不限设备，同时在线"
+    },
+    {
+      "id": "huanqiuti",
+      "name": "环球梯",
+      "devices": "部分套餐截图描述支持多设备并发，具体限制待核实"
+    },
+    {
+      "id": "shenxing",
+      "name": "神行",
+      "devices": "不限设备连接数"
+    },
+    {
+      "id": "yunjiexian",
+      "name": "云界线",
+      "devices": "不限设备（截图卡片）"
+    },
+    {
+      "id": "yuzhou",
+      "name": "宇宙云",
+      "devices": "截图标注不限设备"
+    },
+    {
+      "id": "flyv",
+      "name": "飞V",
+      "devices": "截图标注不限设备"
+    },
+    {
+      "id": "tizi",
+      "name": "梯子云",
+      "devices": "不限设备"
+    },
+    {
+      "id": "lingdong",
+      "name": "灵动云",
+      "devices": "不限设备"
+    },
+    {
+      "id": "sujie",
+      "name": "速界",
+      "devices": "不限设备"
+    },
+    {
+      "id": "guangnian",
+      "name": "光年梯",
+      "devices": "不限设备"
+    },
+    {
+      "id": "langwang",
+      "name": "浪网",
+      "devices": "不限设备"
+    },
+    {
+      "id": "bianyuan",
+      "name": "边缘节点",
+      "devices": "不限制设备连接数量"
+    },
+    {
+      "id": "jilian",
+      "name": "极连云",
+      "devices": "不限同时使用客户端数量"
+    }
+  ],
+  "plans": [
+    {
+      "id": "firefly-1",
+      "name": "Firefly 年付版",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "firefly"
+    },
+    {
+      "id": "firefly-2",
+      "name": "Firefly Lite",
+      "price": 25,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "firefly"
+    },
+    {
+      "id": "firefly-3",
+      "name": "Firefly Plus",
+      "price": 45,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "firefly"
+    },
+    {
+      "id": "firefly-4",
+      "name": "Firefly Blaze",
+      "price": 85,
+      "cycle": "month",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "firefly"
+    },
+    {
+      "id": "firefly-5",
+      "name": "Firefly Nova",
+      "price": 150,
+      "cycle": "month",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "firefly"
+    },
+    {
+      "id": "firefly-6",
+      "name": "Firefly 不限时",
+      "price": 100,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "firefly"
+    },
+    {
+      "id": "weifeng-1",
+      "name": "清风 Breeze",
+      "price": 137,
+      "cycle": "year",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weifeng"
+    },
+    {
+      "id": "weifeng-2",
+      "name": "乘风 Riding",
+      "price": 27,
+      "cycle": "month",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weifeng"
+    },
+    {
+      "id": "weifeng-3",
+      "name": "破风 Breaking",
+      "price": 57,
+      "cycle": "month",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weifeng"
+    },
+    {
+      "id": "weifeng-4",
+      "name": "御风 Mastery",
+      "price": 127,
+      "cycle": "month",
+      "amount": 1200,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weifeng"
+    },
+    {
+      "id": "weifeng-5",
+      "name": "信风不限时",
+      "price": 200,
+      "cycle": "one_time",
+      "amount": 270,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "weifeng"
+    },
+    {
+      "id": "weifeng-6",
+      "name": "长风不限时",
+      "price": 370,
+      "cycle": "one_time",
+      "amount": 570,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "weifeng"
+    },
+    {
+      "id": "wuyou-1",
+      "name": "MINI链接",
+      "price": 79,
+      "cycle": "year",
+      "amount": 40,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "wuyou"
+    },
+    {
+      "id": "wuyou-2",
+      "name": "舒心链接",
+      "price": 19,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "wuyou"
+    },
+    {
+      "id": "wuyou-3",
+      "name": "省心链接",
+      "price": 33,
+      "cycle": "month",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "wuyou"
+    },
+    {
+      "id": "wuyou-6",
+      "name": "100G永久不限时",
+      "price": 108,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "wuyou"
+    },
+    {
+      "id": "wuyou-7",
+      "name": "300G永久不限时",
+      "price": 298,
+      "cycle": "one_time",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "wuyou"
+    },
+    {
+      "id": "shanyue-1",
+      "name": "闪跃年付版",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shanyue"
+    },
+    {
+      "id": "shanyue-2",
+      "name": "闪动 Flicken",
+      "price": 24,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shanyue"
+    },
+    {
+      "id": "shanyue-3",
+      "name": "跃跃 Leap（截图英文识别不清）",
+      "price": 44,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shanyue"
+    },
+    {
+      "id": "shanyue-4",
+      "name": "闪跃 Teleport",
+      "price": 84,
+      "cycle": "month",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shanyue"
+    },
+    {
+      "id": "shanyue-5",
+      "name": "跃迁 Warp",
+      "price": 134,
+      "cycle": "month",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shanyue"
+    },
+    {
+      "id": "lingmao-1",
+      "name": "灵猫年付小包",
+      "price": 85,
+      "cycle": "year",
+      "amount": 45,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingmao"
+    },
+    {
+      "id": "lingmao-2",
+      "name": "灵猫年付 Small",
+      "price": 195,
+      "cycle": "year",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingmao"
+    },
+    {
+      "id": "lingmao-3",
+      "name": "灵猫年付 Big",
+      "price": 295,
+      "cycle": "year",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingmao"
+    },
+    {
+      "id": "lingmao-5",
+      "name": "灵猫月付 Small",
+      "price": 25,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingmao"
+    },
+    {
+      "id": "lingmao-6",
+      "name": "灵猫月付 Big",
+      "price": 45,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingmao"
+    },
+    {
+      "id": "kuajie-1",
+      "name": "跨界年付版",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuajie"
+    },
+    {
+      "id": "kuajie-2",
+      "name": "轻云 Lite",
+      "price": 20,
+      "cycle": "month",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuajie"
+    },
+    {
+      "id": "kuajie-3",
+      "name": "跃云 Leap",
+      "price": 40,
+      "cycle": "month",
+      "amount": 330,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuajie"
+    },
+    {
+      "id": "kuajie-4",
+      "name": "凌云 Soar",
+      "price": 90,
+      "cycle": "month",
+      "amount": 830,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuajie"
+    },
+    {
+      "id": "kuajie-5",
+      "name": "FF Infinity",
+      "price": 130,
+      "cycle": "month",
+      "amount": 1.5,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "kuajie"
+    },
+    {
+      "id": "feimao-1",
+      "name": "飞猫年付档",
+      "price": 84,
+      "cycle": "year",
+      "amount": 50,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "feimao"
+    },
+    {
+      "id": "feimao-2",
+      "name": "飞猫基础档",
+      "price": 25,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "feimao"
+    },
+    {
+      "id": "feimao-3",
+      "name": "飞猫星环版",
+      "price": 45,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "feimao"
+    },
+    {
+      "id": "feimao-4",
+      "name": "飞猫银河版",
+      "price": 85,
+      "cycle": "month",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "feimao"
+    },
+    {
+      "id": "feimao-5",
+      "name": "飞猫高阶档",
+      "price": 150,
+      "cycle": "month",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "feimao"
+    },
+    {
+      "id": "feimao-6",
+      "name": "飞猫永久流量包",
+      "price": 680,
+      "cycle": "one_time",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "feimao"
+    },
+    {
+      "id": "weitu-1",
+      "name": "年付加强专线",
+      "price": 120,
+      "cycle": "year",
+      "amount": 15,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-2",
+      "name": "年付版限量款",
+      "price": 79.9,
+      "cycle": "year",
+      "amount": 45,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-3",
+      "name": "节假日限时开启",
+      "price": 14.9,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-4",
+      "name": "普通版",
+      "price": 19.9,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-5",
+      "name": "进阶版",
+      "price": 29.9,
+      "cycle": "month",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-6",
+      "name": "专业版",
+      "price": 59.9,
+      "cycle": "month",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-7",
+      "name": "高阶版",
+      "price": 119.9,
+      "cycle": "month",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-8",
+      "name": "永久不限时包",
+      "price": 100,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-9",
+      "name": "永久不限时包",
+      "price": 160,
+      "cycle": "one_time",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "weitu"
+    },
+    {
+      "id": "weitu-10",
+      "name": "永久不限时包",
+      "price": 340,
+      "cycle": "one_time",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "weitu"
+    },
+    {
+      "id": "u1s1-1",
+      "name": "就是好用包",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "u1s1"
+    },
+    {
+      "id": "u1s1-2",
+      "name": "普通人真够了包",
+      "price": 20,
+      "cycle": "month",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "u1s1"
+    },
+    {
+      "id": "u1s1-3",
+      "name": "你以为用不到包",
+      "price": 40,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "u1s1"
+    },
+    {
+      "id": "u1s1-4",
+      "name": "高流量档（截图名称识别不清）",
+      "price": 100,
+      "cycle": "month",
+      "amount": 700,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "u1s1"
+    },
+    {
+      "id": "u1s1-5",
+      "name": "我全都要包",
+      "price": 180,
+      "cycle": "month",
+      "amount": 1500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "u1s1"
+    },
+    {
+      "id": "guangsu-1",
+      "name": "轻量版",
+      "price": 99,
+      "cycle": "year",
+      "amount": 59,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangsu"
+    },
+    {
+      "id": "guangsu-2",
+      "name": "极速版",
+      "price": 23,
+      "cycle": "month",
+      "amount": 138,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangsu"
+    },
+    {
+      "id": "guangsu-3",
+      "name": "流光版",
+      "price": 34,
+      "cycle": "month",
+      "amount": 220,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangsu"
+    },
+    {
+      "id": "guangsu-4",
+      "name": "量子版",
+      "price": 68,
+      "cycle": "month",
+      "amount": 450,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangsu"
+    },
+    {
+      "id": "guangsu-5",
+      "name": "无界版",
+      "price": 130,
+      "cycle": "month",
+      "amount": 900,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangsu"
+    },
+    {
+      "id": "guangsu-6",
+      "name": "不限时套餐",
+      "price": 680,
+      "cycle": "one_time",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "guangsu"
+    },
+    {
+      "id": "sogo-1",
+      "name": "小包年付版",
+      "price": 98,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-2",
+      "name": "基础版",
+      "price": 25,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-3",
+      "name": "优选版",
+      "price": 45,
+      "cycle": "month",
+      "amount": 350,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-4",
+      "name": "强化版",
+      "price": 80,
+      "cycle": "month",
+      "amount": 550,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-6",
+      "name": "基础餐不限时版",
+      "price": 120,
+      "cycle": "one_time",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-7",
+      "name": "优选餐不限时版",
+      "price": 220,
+      "cycle": "one_time",
+      "amount": 250,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-8",
+      "name": "强化餐不限时版",
+      "price": 450,
+      "cycle": "one_time",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "sogo"
+    },
+    {
+      "id": "sogo-9",
+      "name": "至尊餐不限时版",
+      "price": 850,
+      "cycle": "one_time",
+      "amount": 1,
+      "unit": "TB",
+      "reset": "none",
+      "brandId": "sogo"
+    },
+    {
+      "id": "xingdaomeng-1",
+      "name": "贴心小包",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-2",
+      "name": "超量150G",
+      "price": 25,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-3",
+      "name": "进阶300G",
+      "price": 50,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-4",
+      "name": "闪光500G",
+      "price": 70,
+      "cycle": "month",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-5",
+      "name": "旗舰1T版",
+      "price": 130,
+      "cycle": "month",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-6",
+      "name": "永久不限时100",
+      "price": 100,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-7",
+      "name": "永久不限时300",
+      "price": 300,
+      "cycle": "one_time",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "xingdaomeng-8",
+      "name": "永久不限时1TB",
+      "price": 600,
+      "cycle": "one_time",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "xingdaomeng"
+    },
+    {
+      "id": "ermao-1",
+      "name": "不限时套餐",
+      "price": 99,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "ermao"
+    },
+    {
+      "id": "ermao-2",
+      "name": "年付小包",
+      "price": 89,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "ermao"
+    },
+    {
+      "id": "ermao-3",
+      "name": "ARES",
+      "price": 20,
+      "cycle": "month",
+      "amount": 130,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "ermao"
+    },
+    {
+      "id": "ermao-4",
+      "name": "AGTH",
+      "price": 40,
+      "cycle": "month",
+      "amount": 230,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "ermao"
+    },
+    {
+      "id": "yifan-1",
+      "name": "年付小包",
+      "price": 98,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yifan"
+    },
+    {
+      "id": "yifan-2",
+      "name": "轻享版",
+      "price": 20,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yifan"
+    },
+    {
+      "id": "yifan-3",
+      "name": "舒享版",
+      "price": 35,
+      "cycle": "month",
+      "amount": 350,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yifan"
+    },
+    {
+      "id": "yifan-4",
+      "name": "尊享版",
+      "price": 55,
+      "cycle": "month",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yifan"
+    },
+    {
+      "id": "muguang-1",
+      "name": "基础版",
+      "price": 20,
+      "cycle": "month",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "muguang"
+    },
+    {
+      "id": "muguang-2",
+      "name": "进阶版",
+      "price": 40,
+      "cycle": "month",
+      "amount": 240,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "muguang"
+    },
+    {
+      "id": "muguang-3",
+      "name": "高阶版",
+      "price": 100,
+      "cycle": "month",
+      "amount": 700,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "muguang"
+    },
+    {
+      "id": "muguang-4",
+      "name": "旗舰版",
+      "price": 180,
+      "cycle": "month",
+      "amount": 1500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "muguang"
+    },
+    {
+      "id": "muguang-6",
+      "name": "不限时轻量包",
+      "price": 219,
+      "cycle": "one_time",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "muguang"
+    },
+    {
+      "id": "muguang-7",
+      "name": "不限时标准包",
+      "price": 529,
+      "cycle": "one_time",
+      "amount": 400,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "muguang"
+    },
+    {
+      "id": "muguang-8",
+      "name": "不限时大容量包",
+      "price": 959,
+      "cycle": "one_time",
+      "amount": 800,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "muguang"
+    },
+    {
+      "id": "quanqiu-1",
+      "name": "BGP智能优化不限时轻量包",
+      "price": 100,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-2",
+      "name": "BGP智能优化不限时标准包",
+      "price": 360,
+      "cycle": "one_time",
+      "amount": 400,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-3",
+      "name": "BGP智能优化不限时大容量包",
+      "price": 700,
+      "cycle": "one_time",
+      "amount": 800,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-4",
+      "name": "轻量版",
+      "price": 99,
+      "cycle": "year",
+      "amount": 59,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-5",
+      "name": "BGP智能优化入门方案",
+      "price": 20,
+      "cycle": "month",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-6",
+      "name": "BGP智能优化进阶方案",
+      "price": 40,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-7",
+      "name": "BGP智能优化高端方案",
+      "price": 100,
+      "cycle": "month",
+      "amount": 700,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "quanqiu-8",
+      "name": "BGP智能优化商业方案",
+      "price": 180,
+      "cycle": "month",
+      "amount": 1500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "quanqiu"
+    },
+    {
+      "id": "yinxingren-1",
+      "name": "星耀风暴365天",
+      "price": 109,
+      "cycle": "year",
+      "amount": 80,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-2",
+      "name": "白银纪元",
+      "price": 24,
+      "cycle": "month",
+      "amount": 144,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-3",
+      "name": "黄金序列",
+      "price": 48,
+      "cycle": "month",
+      "amount": 360,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-4",
+      "name": "HESS",
+      "price": 105,
+      "cycle": "month",
+      "amount": 750,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-5",
+      "name": "ESR",
+      "price": 185,
+      "cycle": "month",
+      "amount": 1.6,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-7",
+      "name": "一次性小流量包",
+      "price": 229,
+      "cycle": "one_time",
+      "amount": 160,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-8",
+      "name": "一次性标准流量包",
+      "price": 549,
+      "cycle": "one_time",
+      "amount": 420,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "yinxingren-9",
+      "name": "一次性精英流量包",
+      "price": 1199,
+      "cycle": "one_time",
+      "amount": 1,
+      "unit": "TB",
+      "reset": "none",
+      "brandId": "yinxingren"
+    },
+    {
+      "id": "kuaili-1",
+      "name": "月狸月付小套餐",
+      "price": 15,
+      "cycle": "month",
+      "amount": 66,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuaili"
+    },
+    {
+      "id": "kuaili-2",
+      "name": "小狸基础版",
+      "price": 22,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuaili"
+    },
+    {
+      "id": "kuaili-3",
+      "name": "灵狸标准版",
+      "price": 35,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuaili"
+    },
+    {
+      "id": "kuaili-4",
+      "name": "天狸顶配版",
+      "price": 130,
+      "cycle": "month",
+      "amount": 1000,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "kuaili"
+    },
+    {
+      "id": "kuaili-5",
+      "name": "狸王永久不限时套餐",
+      "price": 99,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "kuaili"
+    },
+    {
+      "id": "kuaili-6",
+      "name": "森狸年付小套餐",
+      "price": 120,
+      "cycle": "year",
+      "amount": 66,
+      "unit": "GB",
+      "reset": "30d",
+      "brandId": "kuaili"
+    },
+    {
+      "id": "liulian-1",
+      "name": "金桔小包年付特惠版",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "liulian"
+    },
+    {
+      "id": "liulian-2",
+      "name": "小榴莲",
+      "price": 24,
+      "cycle": "month",
+      "amount": 140,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "liulian"
+    },
+    {
+      "id": "liulian-3",
+      "name": "好榴莲",
+      "price": 40,
+      "cycle": "month",
+      "amount": 260,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "liulian"
+    },
+    {
+      "id": "liulian-4",
+      "name": "猫山王",
+      "price": 60,
+      "cycle": "month",
+      "amount": 420,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "liulian"
+    },
+    {
+      "id": "liulian-6",
+      "name": "一次性流量包",
+      "price": 99,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "liulian"
+    },
+    {
+      "id": "liulian-7",
+      "name": "一次性流量包",
+      "price": 498,
+      "cycle": "one_time",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "liulian"
+    },
+    {
+      "id": "shandianshu-1",
+      "name": "年付小包",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "shandianshu-2",
+      "name": "性价比包",
+      "price": 19.88,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "shandianshu-3",
+      "name": "基础包",
+      "price": 24.88,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "shandianshu-4",
+      "name": "进阶包",
+      "price": 38.88,
+      "cycle": "month",
+      "amount": 250,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "shandianshu-5",
+      "name": "尊享包",
+      "price": 68.88,
+      "cycle": "month",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "shandianshu-6",
+      "name": "一次性流量包",
+      "price": 198,
+      "cycle": "one_time",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "shandianshu-7",
+      "name": "一次性流量包",
+      "price": 468,
+      "cycle": "one_time",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "shandianshu"
+    },
+    {
+      "id": "huanqiuti-1",
+      "name": "环球学生套餐",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-2",
+      "name": "环球轻享",
+      "price": 19,
+      "cycle": "month",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-3",
+      "name": "环球畅游",
+      "price": 39,
+      "cycle": "month",
+      "amount": 240,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-4",
+      "name": "环球进阶",
+      "price": 52,
+      "cycle": "month",
+      "amount": 420,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-5",
+      "name": "环球尊享",
+      "price": 69,
+      "cycle": "month",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-6",
+      "name": "环球高阶档",
+      "price": 128,
+      "cycle": "month",
+      "amount": 1200,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-8",
+      "name": "永久流量包",
+      "price": 299,
+      "cycle": "one_time",
+      "amount": 400,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "huanqiuti-9",
+      "name": "环球海量包",
+      "price": 458,
+      "cycle": "one_time",
+      "amount": 650,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "huanqiuti"
+    },
+    {
+      "id": "shenxing-1",
+      "name": "性价比包",
+      "price": 19.88,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shenxing"
+    },
+    {
+      "id": "shenxing-2",
+      "name": "基础包",
+      "price": 24.88,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shenxing"
+    },
+    {
+      "id": "shenxing-3",
+      "name": "进阶包",
+      "price": 38.88,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shenxing"
+    },
+    {
+      "id": "shenxing-4",
+      "name": "尊享包",
+      "price": 68.88,
+      "cycle": "month",
+      "amount": 666,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shenxing"
+    },
+    {
+      "id": "shenxing-6",
+      "name": "年付小包",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "shenxing"
+    },
+    {
+      "id": "yunjiexian-1",
+      "name": "年付小包",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-2",
+      "name": "基础套餐",
+      "price": 19.88,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-3",
+      "name": "基础/标准档",
+      "price": 24.88,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-6",
+      "name": "轻量一次性包",
+      "price": 48.88,
+      "cycle": "one_time",
+      "amount": 50,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-7",
+      "name": "一次性包",
+      "price": 98.88,
+      "cycle": "one_time",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-8",
+      "name": "一次性包",
+      "price": 199,
+      "cycle": "one_time",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-9",
+      "name": "一次性包",
+      "price": 499,
+      "cycle": "one_time",
+      "amount": 400,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yunjiexian-10",
+      "name": "一次性包",
+      "price": 899,
+      "cycle": "one_time",
+      "amount": 800,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yunjiexian"
+    },
+    {
+      "id": "yuzhou-1",
+      "name": "星云年付小包",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yuzhou"
+    },
+    {
+      "id": "yuzhou-2",
+      "name": "行星基础版",
+      "price": 25,
+      "cycle": "month",
+      "amount": 160,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yuzhou"
+    },
+    {
+      "id": "yuzhou-3",
+      "name": "恒星标准版",
+      "price": 50,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yuzhou"
+    },
+    {
+      "id": "yuzhou-4",
+      "name": "轮椅专业版/Cosmos Plan",
+      "price": 100,
+      "cycle": "month",
+      "amount": 700,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "yuzhou"
+    },
+    {
+      "id": "yuzhou-6",
+      "name": "行星基础版不限时",
+      "price": 110,
+      "cycle": "one_time",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yuzhou"
+    },
+    {
+      "id": "yuzhou-7",
+      "name": "恒星标准版不限时",
+      "price": 220,
+      "cycle": "one_time",
+      "amount": 240,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "yuzhou"
+    },
+    {
+      "id": "flyv-1",
+      "name": "65GB超值畅连套餐",
+      "price": 99,
+      "cycle": "year",
+      "amount": 65,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-2",
+      "name": "150GB畅享全能套餐",
+      "price": 25,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-3",
+      "name": "380GB旗舰尊享套餐",
+      "price": 50,
+      "cycle": "month",
+      "amount": 380,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-4",
+      "name": "800GB黑钻至尊套餐",
+      "price": 110,
+      "cycle": "month",
+      "amount": 800,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-5",
+      "name": "1.8TB企业至尊套餐",
+      "price": 190,
+      "cycle": "month",
+      "amount": 1.8,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-6",
+      "name": "130GB永久畅享套餐",
+      "price": 189,
+      "cycle": "one_time",
+      "amount": 130,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-7",
+      "name": "380GB永久尊享套餐",
+      "price": 479,
+      "cycle": "one_time",
+      "amount": 380,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "flyv"
+    },
+    {
+      "id": "flyv-8",
+      "name": "600GB永久旗舰套餐",
+      "price": 799,
+      "cycle": "one_time",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "flyv"
+    },
+    {
+      "id": "tizi-1",
+      "name": "天梯随行年度保活方案",
+      "price": 89,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-2",
+      "name": "初阶网络·基础视界",
+      "price": 25,
+      "cycle": "month",
+      "amount": 125,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-3",
+      "name": "中阶加速·极清多线",
+      "price": 60,
+      "cycle": "month",
+      "amount": 350,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-4",
+      "name": "高阶专线·全球智联",
+      "price": 110,
+      "cycle": "month",
+      "amount": 750,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-5",
+      "name": "顶阶商业·全球骨干",
+      "price": 190,
+      "cycle": "month",
+      "amount": 1.6,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-6",
+      "name": "云买断永不限时轻量包",
+      "price": 169,
+      "cycle": "one_time",
+      "amount": 120,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-7",
+      "name": "云买断永不限时标准包",
+      "price": 449,
+      "cycle": "one_time",
+      "amount": 350,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "tizi"
+    },
+    {
+      "id": "tizi-8",
+      "name": "云买断永不限时精英包",
+      "price": 849,
+      "cycle": "one_time",
+      "amount": 700,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "tizi"
+    },
+    {
+      "id": "lingdong-1",
+      "name": "灵动·拂风",
+      "price": 20,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-2",
+      "name": "灵动·驾浪",
+      "price": 50,
+      "cycle": "month",
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-3",
+      "name": "灵动·破晓",
+      "price": 100,
+      "cycle": "month",
+      "amount": 700,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-4",
+      "name": "灵动·凌霄/凌雷",
+      "price": 180,
+      "cycle": "month",
+      "amount": 1.5,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-5",
+      "name": "灵动·穿云",
+      "price": 99,
+      "cycle": "year",
+      "amount": 70,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-6",
+      "name": "灵动·闲云小流量包",
+      "price": 199,
+      "cycle": "one_time",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-7",
+      "name": "永久流量包",
+      "price": 499,
+      "cycle": "one_time",
+      "amount": 400,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "lingdong-8",
+      "name": "永久流量包",
+      "price": 899,
+      "cycle": "one_time",
+      "amount": 800,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "lingdong"
+    },
+    {
+      "id": "sujie-1",
+      "name": "单月试用小包",
+      "price": 15,
+      "cycle": "month",
+      "amount": 50,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sujie"
+    },
+    {
+      "id": "sujie-2",
+      "name": "限时年付",
+      "price": 90,
+      "cycle": "year",
+      "amount": 70,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sujie"
+    },
+    {
+      "id": "sujie-3",
+      "name": "极速版",
+      "price": 25,
+      "cycle": "month",
+      "amount": 130,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sujie"
+    },
+    {
+      "id": "sujie-4",
+      "name": "超速版",
+      "price": 50,
+      "cycle": "month",
+      "amount": 260,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sujie"
+    },
+    {
+      "id": "sujie-5",
+      "name": "光速版",
+      "price": 99,
+      "cycle": "month",
+      "amount": 550,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "sujie"
+    },
+    {
+      "id": "sujie-6",
+      "name": "跃迁版",
+      "price": 200,
+      "cycle": "month",
+      "amount": 1,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "sujie"
+    },
+    {
+      "id": "guangnian-1",
+      "name": "长期有效不限时套餐",
+      "price": 89,
+      "cycle": "one_time",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "guangnian"
+    },
+    {
+      "id": "guangnian-2",
+      "name": "年付限时套餐",
+      "price": 89,
+      "cycle": "year",
+      "amount": 50,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangnian"
+    },
+    {
+      "id": "guangnian-3",
+      "name": "光年梯入门版",
+      "price": 18,
+      "cycle": "month",
+      "amount": 110,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangnian"
+    },
+    {
+      "id": "guangnian-4",
+      "name": "光年梯晋级版",
+      "price": 34,
+      "cycle": "month",
+      "amount": 220,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangnian"
+    },
+    {
+      "id": "guangnian-5",
+      "name": "光年梯专业版",
+      "price": 68,
+      "cycle": "month",
+      "amount": 450,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangnian"
+    },
+    {
+      "id": "guangnian-6",
+      "name": "光年梯至尊版",
+      "price": 130,
+      "cycle": "month",
+      "amount": 900,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "guangnian"
+    },
+    {
+      "id": "langwang-1",
+      "name": "年付标准",
+      "price": 119,
+      "cycle": "year",
+      "amount": 80,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-2",
+      "name": "入门",
+      "price": 30,
+      "cycle": "month",
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-3",
+      "name": "进阶",
+      "price": 70,
+      "cycle": "month",
+      "amount": 400,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-4",
+      "name": "高",
+      "price": 120,
+      "cycle": "month",
+      "amount": 800,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-5",
+      "name": "商业",
+      "price": 200,
+      "cycle": "month",
+      "amount": 2,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-6",
+      "name": "小流量包",
+      "price": 239,
+      "cycle": "one_time",
+      "amount": 180,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-7",
+      "name": "标准流量包",
+      "price": 569,
+      "cycle": "one_time",
+      "amount": 450,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "langwang"
+    },
+    {
+      "id": "langwang-8",
+      "name": "精英流量包",
+      "price": 1099,
+      "cycle": "one_time",
+      "amount": 900,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "langwang"
+    },
+    {
+      "id": "bianyuan-1",
+      "name": "限时体验月付小包",
+      "price": 15,
+      "cycle": "month",
+      "amount": 50,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "bianyuan"
+    },
+    {
+      "id": "bianyuan-7",
+      "name": "限时年付小包",
+      "price": 89,
+      "cycle": "year",
+      "amount": 45,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "bianyuan"
+    },
+    {
+      "id": "bianyuan-9",
+      "name": "永久不限时200G",
+      "price": 168,
+      "cycle": "one_time",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "bianyuan"
+    },
+    {
+      "id": "bianyuan-10",
+      "name": "永久不限时450G",
+      "price": 299,
+      "cycle": "one_time",
+      "amount": 450,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "bianyuan"
+    },
+    {
+      "id": "jilian-1",
+      "name": "限时年付套餐体验",
+      "price": 96,
+      "cycle": "year",
+      "amount": 60,
+      "unit": "GB",
+      "reset": "30d",
+      "brandId": "jilian"
+    },
+    {
+      "id": "jilian-2",
+      "name": "极连云·基础套餐",
+      "price": 18,
+      "cycle": "month",
+      "amount": 100,
+      "unit": "GB",
+      "reset": "30d",
+      "brandId": "jilian"
+    },
+    {
+      "id": "jilian-3",
+      "name": "极连云·进阶套餐",
+      "price": 32,
+      "cycle": "month",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "jilian"
+    },
+    {
+      "id": "jilian-4",
+      "name": "极连云·旗舰套餐",
+      "price": 61,
+      "cycle": "month",
+      "amount": 500,
+      "unit": "GB",
+      "reset": "unknown",
+      "brandId": "jilian"
+    },
+    {
+      "id": "jilian-5",
+      "name": "极连云·尊享套餐",
+      "price": 122,
+      "cycle": "month",
+      "amount": 1,
+      "unit": "TB",
+      "reset": "unknown",
+      "brandId": "jilian"
+    },
+    {
+      "id": "jilian-6",
+      "name": "极连云·不限时套餐（限量购买）",
+      "price": 168,
+      "cycle": "one_time",
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "jilian"
+    },
+    {
+      "id": "jilian-7",
+      "name": "极连云·不限时套餐",
+      "price": 399,
+      "cycle": "one_time",
+      "amount": 600,
+      "unit": "GB",
+      "reset": "none",
+      "brandId": "jilian"
+    }
+  ]
+}

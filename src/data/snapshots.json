@@ -1,0 +1,9 @@
+[
+ {"id":"KX-01","brandId":"kexinyun","recordedAt":"2026-12-29","sourceDate":null,"sourceReference":"项目资料 §09 · 可信云套餐表","plans":[
+ {"id":"annual-60","name":"年费小礼包","price":96,"cycle":"year","amount":60,"unit":"GB","reset":"30d"},
+ {"id":"basic-150","name":"基础版 Basic","price":25,"cycle":"month","amount":150,"unit":"GB","reset":"unknown"},
+ {"id":"standard-300","name":"标准版 Standard","price":50,"cycle":"month","amount":300,"unit":"GB","reset":"unknown"},
+ {"id":"pro-600","name":"专业版 Pro","price":100,"cycle":"month","amount":600,"unit":"GB","reset":"unknown"},
+ {"id":"ultimate-1500","name":"旗舰版 Ultimate","price":200,"cycle":"month","amount":1.5,"unit":"TB","reset":"unknown"},
+ {"id":"lifetime-50","name":"轻量不限时包","price":50,"cycle":"one_time","amount":50,"unit":"GB","reset":"none"}]}
+]
