@@ -105,24 +105,28 @@ function planPreview(b: Brand) {
     })
     .join("")}</ul>`;
 }
+const TOP_FIVE = ["kexinyun", "muguang", "weifeng", "feimao", "dalaoyun"];
 export const directory = (compact = false) => {
+  const topList = TOP_FIVE.map((id) => brands.find((b) => b.id === id)!).filter(
+    Boolean,
+  );
   const list = compact
-    ? brands.filter((b) =>
-        ["kexinyun", "muguang", "weifeng", "feimao", "dalaoyun"].includes(b.id),
-      )
-    : brands;
-  return `${compact ? "" : `<div class="switches brand-pick"><label>搜索品牌或优惠码<input id="brand-query" type="search" autocomplete="off" placeholder="输入品牌名或优惠码"></label><label>优惠信息<select id="kind">${options(["", "yes", "no"], ["全部品牌", "有优惠码", "未提供优惠码"])}</select></label><label>线路标注<select id="routes">${options(["", "IEPL", "IPLC", "BGP", "中转"], ["全部线路", "IEPL", "IPLC", "BGP", "中转"])}</select></label><button class="reset" type="button" id="clear-brands">清空筛选</button></div><p id="brand-count" role="status">共 ${list.length} 家 · 排列顺序不代表评分</p>`}
+    ? topList
+    : [...topList, ...brands.filter((b) => !TOP_FIVE.includes(b.id))];
+  return `${compact ? "" : `<div class="switches brand-pick"><label>搜索品牌或优惠码<input id="brand-query" type="search" autocomplete="off" placeholder="输入品牌名或优惠码"></label><label>优惠信息<select id="kind">${options(["", "yes", "no"], ["全部品牌", "有优惠码", "未提供优惠码"])}</select></label><label>线路标注<select id="routes">${options(["", "IEPL", "IPLC", "BGP", "中转"], ["全部线路", "IEPL", "IPLC", "BGP", "中转"])}</select></label><button class="pill" type="button" id="apply-brands">确认筛选</button><button class="reset" type="button" id="clear-brands">清空筛选</button></div><p id="brand-count" role="status">共 ${list.length} 家 · 排列顺序不代表评分</p>`}
  ${compact ? "" : "<h2>品牌套餐与注册入口</h2>"}
  <p class="list-disclosure">本组含推广入口，注册可能为本站带来佣金。 <a href="/disclosure/">了解商业关系 →</a></p>
- <div class="postcards">${list
-   .map(
-     (
-       b,
-     ) => `<article class="postcard" data-key="${esc([b.name, b.id, aliases[b.id] || "", ...b.coupons.map((c: { code: string; rule: string }) => c.code)].join(" "))}" data-route="${esc(b.fields.线路类型)}" data-deal="${b.coupons.length ? "yes" : "no"}">
- <div class="cardtop"><h3>${link("/brands/" + b.id + "/", b.name + " ↗")}</h3></div>
- <p>${esc(b.fields.线路类型)} · ${b.rows.length} 条报价</p>${planPreview(b)}${ticket(b, true)}
- <a class="profile-link" href="/brands/${b.id}/">查看${b.name}套餐与条款 →</a></article>`,
-   )
+ <div class="postcards${compact ? "" : " brand-list"}">${list
+   .map((b, idx) => {
+     const num = String(idx + 1).padStart(2, "0");
+     const isTop = idx < 5;
+     return `<article class="postcard${!compact && isTop ? " top-brand" : ""}" data-key="${esc([b.name, b.id, aliases[b.id] || "", ...b.coupons.map((c: { code: string; rule: string }) => c.code)].join(" "))}" data-route="${esc(b.fields.线路类型)}" data-deal="${b.coupons.length ? "yes" : "no"}">
+ <div class="row-main">
+  <div class="cardtop">${compact ? "" : `<span class="brand-num">${num}</span>`}<h3>${link("/brands/" + b.id + "/", b.name + " ↗")}</h3>${!compact && isTop ? `<span class="top-tag">${idx === 0 ? "首选主推" : "精选推荐"}</span>` : ""}</div>
+  <p>${esc(b.fields.线路类型)} · ${b.rows.length} 条报价</p>${planPreview(b)}
+ </div>
+ <div class="row-side">${ticket(b, true)}<a class="profile-link" href="/brands/${b.id}/">查看${b.name}套餐与条款 →</a></div></article>`;
+   })
    .join("")}
  ${compact ? `<a class="all-brands" href="/brands/">全部 ${brands.length} 家品牌 ↗<small>找套餐、注册入口和优惠码</small></a>` : ""}</div>`;
 };

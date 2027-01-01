@@ -280,7 +280,7 @@ const files = import.meta.glob("../content/*.md", {
 }) as Record<string, string>;
 for (let raw of Object.values(files)) {
   raw = resolveValues(raw);
-  const [head, ...lines] = raw.trim().split("\n");
+  const [head, ...lines] = raw.trim().split(/\r?\n/);
   const [slug, title, desc, rel] = head.split("|");
   let body = lines
     .filter(Boolean)

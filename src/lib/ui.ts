@@ -362,6 +362,39 @@ document.querySelectorAll<HTMLFormElement>("form[data-tool]").forEach((f) => {
     if (id === "compare") history.replaceState(null, "", location.pathname);
     if (["filters", "compare"].includes(id)) setTimeout(refresh);
   };
+  f.querySelectorAll<HTMLButtonElement>("[data-set-field]").forEach((btn) => {
+    btn.onclick = () => {
+      const name = btn.dataset.setField!,
+        val = btn.dataset.setVal!;
+      const input = f.elements.namedItem(name) as HTMLInputElement | null;
+      if (!input) return;
+      input.value = val;
+      f.querySelectorAll<HTMLButtonElement>(
+        `[data-set-field="${name}"]`,
+      ).forEach((b) => b.classList.toggle("active", b === btn));
+      refresh();
+    };
+  });
+  f.querySelectorAll<HTMLButtonElement>("[data-filter-preset]").forEach((btn) => {
+    btn.onclick = () => {
+      const setVal = (name: string, value: string) => {
+        const el = f.elements.namedItem(name) as
+          | HTMLInputElement
+          | HTMLSelectElement
+          | null;
+        if (el) el.value = value;
+      };
+      setVal("cycle", btn.dataset.cycle || "");
+      setVal("gb", btn.dataset.gb || "0");
+      setVal("limit", btn.dataset.limit || "0");
+      setVal("sort", btn.dataset.sort || "price");
+      limit = f.dataset.compact === "true" ? 6 : 20;
+      f.querySelectorAll<HTMLButtonElement>("[data-filter-preset]").forEach(
+        (b) => b.classList.toggle("active", b === btn),
+      );
+      refresh();
+    };
+  });
   // The default HTML state must be safe before hydration and if the bundle fails.
   f.querySelector<HTMLFieldSetElement>("fieldset")!.disabled = false;
   f.querySelector<HTMLElement>(".js-required")!.hidden = true;
@@ -412,12 +445,27 @@ if (search) {
 }
 const brandQuery = $("#brand-query") as HTMLInputElement;
 if (brandQuery) {
+  const listEl = $(".postcards.brand-list");
+  if (listEl) {
+    const rest = Array.from(
+      listEl.querySelectorAll<HTMLElement>(".postcard:not(.top-brand)"),
+    );
+    for (let i = rest.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [rest[i], rest[j]] = [rest[j], rest[i]];
+    }
+    rest.forEach((card, i) => {
+      const badge = card.querySelector(".brand-num");
+      if (badge) badge.textContent = String(i + 6).padStart(2, "0");
+      listEl.appendChild(card);
+    });
+  }
   const kind = $("#kind") as HTMLSelectElement,
     route = $("#routes") as HTMLSelectElement;
   const cards = document.querySelectorAll<HTMLElement>(".postcard");
   const norm = (x: string) =>
     x.normalize("NFKC").replace(/\s/g, "").toLowerCase();
-  function applyFilters() {
+  function applyFilters(fromButton = false) {
     let count = 0;
     cards.forEach((card) => {
       card.hidden =
@@ -426,17 +474,36 @@ if (brandQuery) {
         !card.dataset.route!.includes(route.value);
       if (!card.hidden) count++;
     });
-    $("#brand-count")!.textContent = count
-      ? `共 ${count} 家 · 排列顺序不代表评分`
+    const tags = [
+      brandQuery.value.trim() && `关键词「${brandQuery.value.trim()}」`,
+      kind.value && kind.options[kind.selectedIndex].text,
+      route.value && `线路 ${route.value}`,
+    ].filter(Boolean);
+    const status = $("#brand-count")!;
+    status.textContent = count
+      ? `${tags.length ? `已筛选出 ${count} 家（${tags.join(" · ")}）` : `共 ${count} 家 · 排列顺序不代表评分`}`
       : "没找到匹配品牌，请更换名称或清空筛选。";
+    if (fromButton) {
+      status.classList.remove("flash");
+      void status.offsetWidth;
+      status.classList.add("flash");
+      status.scrollIntoView({ block: "start", behavior: "smooth" });
+    }
   }
-  kind.onchange = route.onchange = brandQuery.oninput = applyFilters;
+  kind.onchange = route.onchange = brandQuery.oninput = () => applyFilters(false);
+  $("#apply-brands")!.onclick = () => applyFilters(true);
+  brandQuery.onkeydown = (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      applyFilters(true);
+    }
+  };
   $("#clear-brands")!.onclick = () => {
     kind.value = route.value = brandQuery.value = "";
-    applyFilters();
+    applyFilters(false);
     brandQuery.focus();
   };
-  applyFilters();
+  applyFilters(false);
 }
 document.querySelectorAll<HTMLButtonElement>(".copy-code").forEach((button) => {
   button.onclick = async () => {

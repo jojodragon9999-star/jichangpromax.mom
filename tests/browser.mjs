@@ -109,7 +109,7 @@ for (const width of [360, 390, 768, 1280, 1440, 1024, 1920]) {
         assert.ok(await p.locator(".faq p").first().isVisible());
       } else if (slug.startsWith("brands"))
         assert.equal(
-          await p.locator("a[rel~=sponsored]").getAttribute("href"),
+          await p.locator(".story a[rel~=sponsored]").first().getAttribute("href"),
           "https://work.kosingaff.com/#/?code=rjPHiANt",
         );
       else if (slug === "missing") assert.match(body, /迷路/);

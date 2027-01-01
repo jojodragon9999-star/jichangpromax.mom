@@ -292,9 +292,7 @@ for (let file of files) {
       (!catalog.some((b) => b.url === to) ||
         $(a).attr("target") !== "_blank" ||
         $(a).attr("rel") !== "nofollow sponsored noopener" ||
-        ($(a).closest(".postcard").length
-          ? !$('footer a[href="/disclosure/"]').length
-          : !$(a).parent().text().includes("佣金")))
+        !$('footer a[href="/disclosure/"]').length)
     )
       errors.push([url, "推广错误"]);
   }

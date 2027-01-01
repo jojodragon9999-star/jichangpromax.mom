@@ -14,16 +14,29 @@ const safeStart = `<p class="js-required">此工具需要 JavaScript。若未加
 export const budget =
   () => `<section class="receipt" id="budget"><div class="stub"><h2>${calcIcon}我的用量单</h2><span>示例输入，可修改</span><div class="code" aria-hidden="true"></div></div>
 <form data-tool="budget" method="dialog">${safeStart}<div class="fields">
-${number("每月预计流量", "d", 60, 0.01, 100000, 0.01, "GB", [10, 30, 60, 100, 150, 300, 600])}
-${number("使用时间", "m", 12, 1, 120, 1, "个月", [1, 3, 6, 12, 24])}
-${number("最高月均预算", "b", 30, 0.01, 100000, 0.01, "元", [10, 20, 30, 50, 100])}
+${number("每月预计流量", "d", 60, 10, 100000, 10, "GB")}
+${number("使用时间", "m", 12, 1, 120, 1, "个月")}
+${number("最高月均预算", "b", 30, 5, 100000, 5, "元")}
 <button class="pink">匹配套餐 <span>↗</span></button></div>
-<div class="switches">${brandSelect()}${check("接受年付", "annual", true)}${check("接受一次性流量包", "once", true)}<details><summary>更多条件</summary>${check("允许重复购买", "repeat")}${number("实际流量倍率", "x", 1, 0.01, 100)}${number("首笔上限 · 元（0 不限）", "first", 0)}<label>本期开始日（可选）<input name="start" type="date" min="2000-01-01" max="2099-12-31"></label></details><button class="reset" type="reset">重置</button></div>
+<div class="quick-presets">
+<div class="quick-gb" role="group" aria-label="常用每月流量快速选择"><span>常用流量：</span>${[30, 60, 100, 150, 300, 500, 1000, 1500].map((v) => `<button type="button" data-set-field="d" data-set-val="${v}"${v === 60 ? ' class="active"' : ""}>${v} GB</button>`).join("")}</div>
+<div class="quick-gb" role="group" aria-label="常用使用时间快速选择"><span>使用时间：</span>${[1, 3, 6, 12, 24].map((v) => `<button type="button" data-set-field="m" data-set-val="${v}"${v === 12 ? ' class="active"' : ""}>${v} 个月</button>`).join("")}</div>
+<div class="quick-gb" role="group" aria-label="常用月均预算快速选择"><span>月均预算：</span>${[10, 15, 20, 30, 50, 80, 100, 200].map((v) => `<button type="button" data-set-field="b" data-set-val="${v}"${v === 30 ? ' class="active"' : ""}>${v} 元</button>`).join("")}</div>
+</div>
+<div class="switches">${brandSelect()}${check("接受年付", "annual", true)}${check("接受一次性流量包", "once", true)}<details><summary>更多条件</summary>${check("允许重复购买", "repeat")}${number("实际流量倍率", "x", 1, 0.1, 100, 0.1)}${number("首笔上限 · 元（0 不限）", "first", 0, 0, 100000, 10)}<label>本期开始日（可选）<input name="start" type="date" min="2000-01-01" max="2099-12-31"></label></details><button class="reset" type="reset">重置</button></div>
 <small>按每期用量均匀估算，每 30 天刷新按 30 天一周期计算，和自然月有差异。预算按全期平均。可在更多条件中另设首笔上限。<br>${catalogNote}</small>
 </fieldset><div class="out" aria-live="polite"></div></form></section>`;
+const filterPresets = [
+  ["全部套餐", "", "0", "0", "price"],
+  ["高性价比（元/GB 最低）", "", "100", "0", "cost"],
+  ["月付推荐（¥30 内）", "month", "100", "30", "cost"],
+  ["年付划算（月均最低）", "year", "0", "0", "month"],
+  ["不限时流量包", "one_time", "0", "0", "cost"],
+  ["大流量（300GB+）", "month", "300", "0", "cost"],
+];
 export const filters = (
   compact = false,
-) => `<form data-tool="filters" data-compact="${compact}" method="dialog">${safeStart}<div class="fields">${select("计费周期", "cycle", ["", "month", "year", "one_time"], ["全部周期", "月付", "年付", "一次性"])}${number("月额度下限 · GB", "gb", 0)}${number("折合月费上限 · 元", "limit", 0)}${select("从低到高排序", "sort", ["price", "month", "gb", "cost"], ["实际付款", "折合月费", "流量额度", "每 GB 成本"])}</div>
+) => `<form data-tool="filters" data-compact="${compact}" method="dialog">${safeStart}<div class="quick-gb" role="group" aria-label="套餐快捷对比视角"><span>快捷对比：</span>${filterPresets.map(([label, cycle, gb, limit, sort], i) => `<button type="button" data-filter-preset data-cycle="${cycle}" data-gb="${gb}" data-limit="${limit}" data-sort="${sort}"${i === 0 ? ' class="active"' : ""}>${label}</button>`).join("")}</div><div class="fields">${select("计费周期", "cycle", ["", "month", "year", "one_time"], ["全部周期", "月付", "年付", "一次性"])}${number("月额度下限 · GB", "gb", 0, 0, 100000, 10)}${number("折合月费上限 · 元", "limit", 0, 0, 100000, 5)}${select("从低到高排序", "sort", ["price", "month", "gb", "cost"], ["实际付款", "折合月费", "流量额度", "每 GB 成本"])}</div>
 <div class="switches">${brandSelect(true)}${select("设备", "devices", ["", "multi", "exact"], ["不限条件", "标注多设备", "已核实台数"])}${select("证据", "evidence", ["", "claim", "tested"], ["全部资料", "品牌资料", "独立实测"])}${check("紧凑卡片", "compact")}<button class="reset" type="reset">重置</button></div><small>0 表示不限。一次性包没有月额度和月费，设置相关限制后会排除。单价假定用满。<a href="/brands/">查看所有品牌与报价 →</a> ${catalogNote}</small></fieldset><div class="out" aria-live="polite">${planTable(allPlans.slice(0, compact ? 6 : 20))}</div></form>`;
 const planSelect = select(
   "选择套餐",

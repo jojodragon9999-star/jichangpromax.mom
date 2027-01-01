@@ -3,6 +3,8 @@ import '../styles/site.css'
 import {page,pages} from '../lib/pages'
 import {nav,site,brand,faq} from '../lib/shared'
 import clients from '../data/clients.json'
+import catalog from '../data/catalog.json'
+import info from '../data/commercial.json'
 import {revisionFor} from '../lib/revisions'
 import archive from '../data/chapter-archive.json'
 
@@ -28,12 +30,31 @@ const previous = archive[slug as keyof typeof archive]
 const anchors = new Map(Object.entries(previous?.headings ?? {}).map(([id, heading]) => [heading, id]))
 const toc:{id:string,title:string,added:boolean}[] = []
 let inserted = 0
-const content = slug ? body.replace(/<h2>([^<]+)<\/h2>/g, (_:string, title:string) => {
+let content = slug ? body.replace(/<h2>([^<]+)<\/h2>/g, (_:string, title:string) => {
   const added = Boolean(previous && !anchors.has(title))
   const id = anchors.get(title) ?? (added ? 'study-' + (++inserted) : 'h' + (toc.length + 1))
   toc.push({id, title, added})
   return '<h2 id="' + id + '">' + title + '</h2>'
 }) : body
+if (slug && !slug.startsWith('brands') && slug !== 'search' && slug !== 'sitemap') {
+  const brandEntries = [...catalog].sort((a, b) => b.name.length - a.name.length)
+  const brandMap = new Map(brandEntries.map((b) => [b.name, b.id]))
+  const brandRx = new RegExp(brandEntries.map((b) => b.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g')
+  const skipTags = new Set(['a', 'h1', 'h2', 'h3', 'summary', 'code', 'script', 'style', 'option', 'button', 'caption', 'th'])
+  let depth = 0
+  content = content.split(/(<[^>]+>)/g).map((part:string) => {
+    if (part.startsWith('<')) {
+      const m = part.match(/^<(\/)?([a-z0-9]+)/i)
+      if (m && skipTags.has(m[2].toLowerCase())) {
+        if (m[1]) depth = Math.max(0, depth - 1)
+        else if (!part.endsWith('/>')) depth++
+      }
+      return part
+    }
+    if (depth > 0) return part
+    return part.replace(brandRx, (name) => `<a class="brand-link" href="/brands/${brandMap.get(name)}/">${name}</a>`)
+  }).join('')
+}
 const addition = toc.find(t=>t.added)
 const wide=slug==='brands'||slug==='plans'||slug==='compare'||slug.startsWith('tools/')
 const titleFor=(id:string)=>page(id)?.title||id
@@ -61,7 +82,7 @@ const budgetLink=slug?'/tools/budget/':'#budget'
 {!slug?<Fragment set:html={content}/>:<>
 <nav class="crumb" aria-label="面包屑">{crumbs.slice(0,-1).map(c=><><a href={c.url}>{c.title}</a> / </>)}{title}</nav>
 <div class:list={['reading',{wide}]}>
-{toc.length>=2&&<details open class="toc"><summary>本页目录</summary>{toc.map(t=><a href={'#'+t.id}>{t.title}</a>)}</details>}
+{toc.length>=2&&<aside class="rail" aria-label="本页目录与注册入口"><details open class="toc"><summary>本页目录</summary>{toc.map(t=><a href={'#'+t.id}>{t.title}</a>)}</details>{info.affiliate.active&&<a class="toc-brand" href={info.affiliate.url} target="_blank" rel="nofollow sponsored noopener" aria-label={`前往${info.brand.name}注册，新窗口`}><span>{info.brand.name}</span><em>注册 ↗</em></a>}</aside>}
 <article class="story">
 <div class="kicker">PINK POST CLUB　/　{type==='Dataset'?'研究档案':'粉色流量邮局'}</div>
 <h1>{title}</h1><p class="answer">{desc}</p>
@@ -74,6 +95,6 @@ const budgetLink=slug?'/tools/budget/':'#budget'
 </div></>}
 </main>
 <footer><div class="wrap"><div><a class="logo" href="/" set:html={logo}/><p>把复杂的网络，讲得简单一点。</p><small>jichangpromax.mom · 独立第三方内容品牌</small></div>
-{[['airport-recommendation','pricing','brands','tools','clients','sitemap'],['about','methodology','editorial-policy','disclosure'],['privacy','disclaimer','contact']].map((set,i)=><div>{set.map(id=><a href={'/'+id+'/'}>{titleFor(id)}</a>)}{i===2&&<a href="https://t.me/yzq1529561465">@yzq1529561465 ↗</a>}</div>)}</div></footer>
+{[['airport-recommendation','pricing','brands','tools','clients','sitemap'],['about','methodology','editorial-policy','disclosure'],['privacy','disclaimer','contact']].map((set,i)=><div>{set.map(id=><a href={'/'+id+'/'}>{titleFor(id)}</a>)}{i===2&&<a href="mailto:jojodragon9999@gmail.com">jojodragon9999@gmail.com</a>}</div>)}</div></footer>
 <script>import '../lib/ui'</script>
 </body></html>
