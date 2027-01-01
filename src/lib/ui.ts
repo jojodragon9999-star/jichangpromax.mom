@@ -1,5 +1,6 @@
 import { buildSearch, type SearchItem } from "./search";
-import { allPlans } from "./all-plans";
+import { allPlans, brandRank } from "./all-plans";
+import { brandGroupedTables } from "./forms";
 import {
   type Plan,
   plans,
@@ -173,12 +174,13 @@ document.querySelectorAll<HTMLFormElement>("form[data-tool]").forEach((f) => {
           link("/compare/", "继续比较 →"),
       );
     } else if (id === "filters") {
+      const sortMode = s("sort") || "brand";
       let set = filterPlans(
         allPlans,
         s("cycle"),
         n("gb"),
         n("limit"),
-        s("sort"),
+        sortMode === "brand" ? "price" : sortMode,
       ).filter(
         (p) =>
           (!s("brand") || p.brandId === s("brand")) &&
@@ -186,33 +188,53 @@ document.querySelectorAll<HTMLFormElement>("form[data-tool]").forEach((f) => {
           (s("devices") !== "multi" || /不限|多设备/.test(p.devices)) &&
           s("evidence") !== "tested",
       );
-      set.sort(
-        (a, b) =>
-          Number(b.brandId === "kexinyun") - Number(a.brandId === "kexinyun"),
-      );
-      const visible = set.slice(0, limit);
-      result(
-        `<p>共 ${set.length} 条 · 已显示 ${visible.length} 条</p>` +
-          (has("compact") && set.length
-            ? visible
-                .map(
-                  (p) =>
-                    `<div class="result">${plink(p)} · ${priceTag(p)} · ${quota(p)}<br>月均 ${money(monthly(p))} · ${perGB(p).toFixed(3)} 元/GB · ${reset(p)}<br>${p.brand} · ${p.devices} · ${p.status}</div>`,
-                )
-                .join("")
-            : planTable(visible)) +
-          (set.length > limit
-            ? '<button class="pill" type="button" data-more>显示更多套餐 ↓</button>'
-            : ""),
-      );
-      const more = out.querySelector<HTMLButtonElement>("[data-more]");
-      if (more)
-        more.onclick = () => {
-          const i = limit;
-          limit += 20;
-          run();
-          out.querySelectorAll("a")[i]?.focus();
-        };
+      if (sortMode === "brand") {
+        set.sort(
+          (a, b) =>
+            (brandRank.get(a.brandId) ?? 99) -
+              (brandRank.get(b.brandId) ?? 99) || a.price - b.price,
+        );
+        const brandCount = new Set(set.map((p) => p.brandId)).size;
+        result(
+          `<p>共 ${brandCount} 家品牌 · ${set.length} 条套餐（按 34 家品牌顺序完整归拢）</p>` +
+            (has("compact") && set.length
+              ? set
+                  .map(
+                    (p) =>
+                      `<div class="result"><strong>${p.brand}</strong> · ${plink(p)} · ${priceTag(p)} · ${quota(p)}<br>月均 ${money(monthly(p))} · ${perGB(p).toFixed(3)} 元/GB · ${reset(p)} · ${p.devices}</div>`,
+                  )
+                  .join("")
+              : brandGroupedTables(set)),
+        );
+      } else {
+        set.sort(
+          (a, b) =>
+            Number(b.brandId === "kexinyun") - Number(a.brandId === "kexinyun"),
+        );
+        const visible = set.slice(0, limit);
+        result(
+          `<p>共 ${set.length} 条 · 已显示 ${visible.length} 条</p>` +
+            (has("compact") && set.length
+              ? visible
+                  .map(
+                    (p) =>
+                      `<div class="result"><strong>${p.brand}</strong> · ${plink(p)} · ${priceTag(p)} · ${quota(p)}<br>月均 ${money(monthly(p))} · ${perGB(p).toFixed(3)} 元/GB · ${reset(p)} · ${p.devices}</div>`,
+                  )
+                  .join("")
+              : planTable(visible)) +
+            (set.length > limit
+              ? '<button class="pill" type="button" data-more>显示更多套餐 ↓</button>'
+              : ""),
+        );
+        const more = out.querySelector<HTMLButtonElement>("[data-more]");
+        if (more)
+          more.onclick = () => {
+            const i = limit;
+            limit += 20;
+            run();
+            out.querySelectorAll("a")[i]?.focus();
+          };
+      }
     } else if (id === "compare") {
       f.querySelectorAll<HTMLElement>("[data-choose]").forEach(
         (el) =>

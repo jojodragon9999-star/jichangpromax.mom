@@ -80,8 +80,8 @@ test("区分每三十天和自然月", () => {
 import { allPlans, comparisonBrands } from "../src/lib/all-plans";
 import brands from "../src/data/catalog.json";
 test("V2.2 逐档检查可比范围和计费单位", () => {
-  expect(comparisonBrands.length).toBe(33);
-  expect(allPlans.length).toBe(213);
+  expect(comparisonBrands.length).toBe(34);
+  expect(allPlans.length).toBe(220);
   expect(new Set(allPlans.map((p) => p.id)).size).toBe(allPlans.length);
   for (const b of brands) {
     const set = allPlans.filter((p) => p.brandId === b.id);
@@ -121,7 +121,7 @@ test("V2.2 逐档检查可比范围和计费单位", () => {
 test("V2.2 折扣不改变跨品牌排序与预算", () => {
   const result = filterPlans(allPlans, "month", 0, 0, "price");
   expect(result[0].price).toBe(Math.min(...result.map((p) => p.price)));
-  expect(allPlans.some((p) => p.brandId === "dalaoyun")).toBe(false);
+  expect(allPlans.some((p) => p.brandId === "dalaoyun")).toBe(true);
   expect(allPlans.find((p) => p.name === "森狸年付小套餐")?.reset).toBe("30d");
   expect(allPlans.find((p) => p.name === "Firefly Lite")?.reset).toBe(
     "unknown",

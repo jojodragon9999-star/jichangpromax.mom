@@ -116,26 +116,24 @@ export const planTable = (set = plans) =>
   set.length
     ? table(
         [
-          "套餐",
           "品牌",
+          "套餐",
           "实际付款",
           "折合每月",
           "额度",
           "元 / GB",
           "重置条件",
           "设备",
-          "证据",
         ],
         set.map((p) => [
+          link("/brands/" + p.brandId + "/", esc(p.brand)),
           plink(p),
-          p.brand,
           money(p.price) + " / " + cycle(p),
           money(monthly(p)),
           quota(p),
           perGB(p).toFixed(3),
           reset(p),
           p.devices,
-          p.status,
         ]),
         "套餐标价 · 人民币",
       )

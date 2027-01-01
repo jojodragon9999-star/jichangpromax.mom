@@ -1,10 +1,22 @@
 import { plans, type Plan } from "./calc";
 import comparison from "../data/comparison.json";
-export const comparisonBrands = comparison.brands.filter(
+import catalog from "../data/catalog.json";
+
+const TOP_FIVE = ["kexinyun", "muguang", "weifeng", "feimao", "dalaoyun"];
+const rawBrands = comparison.brands.filter(
   (b) =>
     b.id === "kexinyun" || comparison.plans.some((p) => p.brandId === b.id),
 );
-export const allPlans: Plan[] = [
+export const comparisonBrands = [
+  ...TOP_FIVE.map((id) => rawBrands.find((b) => b.id === id)!).filter(Boolean),
+  ...rawBrands.filter((b) => !TOP_FIVE.includes(b.id)),
+];
+export const brandRank = new Map(
+  comparisonBrands.map((b, i) => [b.id, i]),
+);
+export const brandCatalogMap = new Map(catalog.map((b) => [b.id, b]));
+
+const rawPlans: Plan[] = [
   ...plans,
   ...comparison.plans.map((p) => {
     const b = comparisonBrands.find((b) => b.id === p.brandId)!;
@@ -19,6 +31,11 @@ export const allPlans: Plan[] = [
     };
   }),
 ];
+
+export const allPlans: Plan[] = rawPlans.sort(
+  (a, b) => (brandRank.get(a.brandId) ?? 99) - (brandRank.get(b.brandId) ?? 99),
+);
+
 export const catalogNote =
   "清单 V2.2 · " +
   comparisonBrands.length +

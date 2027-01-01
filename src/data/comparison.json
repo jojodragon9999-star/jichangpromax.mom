@@ -2241,6 +2241,76 @@
       "unit": "GB",
       "reset": "none",
       "brandId": "jilian"
+    },
+    {
+      "id": "dalaoyun-1",
+      "brandId": "dalaoyun",
+      "name": "年付活动包",
+      "cycle": "year",
+      "price": 96,
+      "amount": 60,
+      "unit": "GB",
+      "reset": "unknown"
+    },
+    {
+      "id": "dalaoyun-2",
+      "brandId": "dalaoyun",
+      "name": "财云福利版",
+      "cycle": "month",
+      "price": 19.99,
+      "amount": 100,
+      "unit": "GB",
+      "reset": "unknown"
+    },
+    {
+      "id": "dalaoyun-3",
+      "brandId": "dalaoyun",
+      "name": "初云进阶版",
+      "cycle": "month",
+      "price": 25,
+      "amount": 150,
+      "unit": "GB",
+      "reset": "unknown"
+    },
+    {
+      "id": "dalaoyun-4",
+      "brandId": "dalaoyun",
+      "name": "凌云基础版",
+      "cycle": "month",
+      "price": 43,
+      "amount": 300,
+      "unit": "GB",
+      "reset": "unknown"
+    },
+    {
+      "id": "dalaoyun-5",
+      "brandId": "dalaoyun",
+      "name": "御云高级版",
+      "cycle": "month",
+      "price": 73,
+      "amount": 600,
+      "unit": "GB",
+      "reset": "unknown"
+    },
+    {
+      "id": "dalaoyun-6",
+      "brandId": "dalaoyun",
+      "name": "闲云不限时包",
+      "cycle": "one_time",
+      "price": 268,
+      "amount": 200,
+      "unit": "GB",
+      "reset": "none"
+    },
+    {
+      "id": "dalaoyun-7",
+      "brandId": "dalaoyun",
+      "name": "悠云不限时包",
+      "cycle": "one_time",
+      "price": 498,
+      "amount": 500,
+      "unit": "GB",
+      "reset": "none"
     }
   ]
 }

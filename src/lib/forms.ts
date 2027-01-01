@@ -1,4 +1,53 @@
-import { allPlans, comparisonBrands, catalogNote } from "./all-plans";
+import {
+  allPlans,
+  comparisonBrands,
+  catalogNote,
+  brandCatalogMap,
+  brandRank,
+} from "./all-plans";
+import { plans, type Plan } from "./calc";
+import { planTable, number, select, check, systems, priceTag, esc } from "./shared";
+export function brandGroupedTables(set: Plan[]) {
+  if (!set.length) return "<p>没有符合条件的样本。请放宽筛选条件。</p>";
+  const groups = new Map<string, Plan[]>();
+  for (const p of set) {
+    const arr = groups.get(p.brandId) || [];
+    arr.push(p);
+    groups.set(p.brandId, arr);
+  }
+  const ordered = [...groups.entries()].sort(
+    (a, b) => (brandRank.get(a[0]) ?? 99) - (brandRank.get(b[0]) ?? 99),
+  );
+  return ordered
+    .map(([brandId, items], idx) => {
+      const b = brandCatalogMap.get(brandId);
+      const num = String(idx + 1).padStart(2, "0");
+      const line = b?.fields?.["线路类型"] || "";
+      const ip = b?.fields?.["IP 类型"] || "";
+      const regions = b?.regions || "";
+      const coupon = b?.coupons?.[0]?.code || "";
+      const url = b?.url || "";
+      const brandName = b?.name || items[0].brand;
+      return `<section class="brand-db-group${brandId === "kexinyun" ? " is-top" : ""}">
+  <div class="brand-db-head">
+    <div class="brand-db-title">
+      <span class="brand-db-num">${num}</span>
+      <h3><a href="/brands/${brandId}/">${esc(brandName)}</a></h3>
+      <span class="brand-db-count">${items.length} 档套餐</span>
+      ${line ? `<span class="brand-db-tag">${esc(line)}</span>` : ""}
+      ${coupon ? `<span class="brand-db-code">优惠码 <code>${esc(coupon)}</code></span>` : ""}
+    </div>
+    <div class="brand-db-links">
+      <a href="/brands/${brandId}/">品牌档案 →</a>
+      ${url ? `<a class="pill" href="${esc(url)}" target="_blank" rel="nofollow sponsored noopener">注册 ↗</a>` : ""}
+    </div>
+  </div>
+  ${regions || ip ? `<p class="brand-db-meta">${regions ? `<span><strong>节点地区：</strong>${esc(regions)}</span>` : ""}${ip && !ip.includes("未明确") ? `<span><strong>IP / 解锁：</strong>${esc(ip)}</span>` : ""}</p>` : ""}
+  ${planTable(items)}
+</section>`;
+    })
+    .join("");
+}
 const brandSelect = (all = false) =>
   select(
     "品牌",
@@ -6,8 +55,6 @@ const brandSelect = (all = false) =>
     [...(all ? [""] : []), ...comparisonBrands.map((b) => b.id)],
     [...(all ? ["全部品牌"] : []), ...comparisonBrands.map((b) => b.name)],
   );
-import { plans } from "./calc";
-import { planTable, number, select, check, systems, priceTag } from "./shared";
 const calcIcon =
   '<svg aria-hidden="true" width="36" height="40" viewBox="0 0 36 40" stroke="currentColor" stroke-width="2.6" fill="none" transform="rotate(-9)"><rect x="5" y="2" width="26" height="36" rx="4" fill="#fff8ef"/><rect x="10" y="7" width="16" height="7" rx="1" fill="#ff6a99"/><path d="M10 20h3m3 0h3m3 0h3m-15 6h3m3 0h3m3 0h3m-15 6h3m3 0h3m3 0h3"/></svg>';
 const safeStart = `<p class="js-required">此工具需要 JavaScript。若未加载，可先<a href="/brands/">查看各品牌套餐与条款</a>。</p><fieldset disabled>`;
@@ -28,8 +75,8 @@ ${number("最高月均预算", "b", 30, 5, 100000, 5, "元")}
 </fieldset><div class="out" aria-live="polite"></div></form></section>`;
 export const filters = (
   compact = false,
-) => `<form data-tool="filters" data-compact="${compact}" method="dialog">${safeStart}<div class="fields">${select("计费周期", "cycle", ["", "month", "year", "one_time"], ["全部周期", "月付", "年付", "一次性"])}${number("月额度下限 · GB", "gb", 0, 0, 100000, 10)}${number("折合月费上限 · 元", "limit", 0, 0, 100000, 5)}${select("从低到高排序", "sort", ["price", "month", "gb", "cost"], ["实际付款", "折合月费", "流量额度", "每 GB 成本"])}</div>
-<div class="switches">${brandSelect(true)}${select("设备", "devices", ["", "multi", "exact"], ["不限条件", "标注多设备", "已核实台数"])}${select("证据", "evidence", ["", "claim", "tested"], ["全部资料", "品牌资料", "独立实测"])}${check("紧凑卡片", "compact")}<button class="reset" type="reset">重置</button></div><small>0 表示不限。一次性包没有月额度和月费，设置相关限制后会排除。单价假定用满。<a href="/brands/">查看所有品牌与报价 →</a> ${catalogNote}</small></fieldset><div class="out" aria-live="polite">${planTable(allPlans.slice(0, compact ? 6 : 20))}</div></form>`;
+) => `<form data-tool="filters" data-compact="${compact}" method="dialog">${safeStart}<div class="fields">${select("计费周期", "cycle", ["", "month", "year", "one_time"], ["全部周期", "月付", "年付", "一次性"])}${number("月额度下限 · GB", "gb", 0, 0, 100000, 10)}${number("折合月费上限 · 元", "limit", 0, 0, 100000, 5)}${select("排序方式", "sort", ["brand", "price", "month", "gb", "cost"], ["按品牌归拢（34家）", "实际付款从低到高", "折合月费从低到高", "流量额度从低到高", "每 GB 成本从低到高"])}</div>
+<div class="switches">${brandSelect(true)}${select("设备", "devices", ["", "multi", "exact"], ["不限条件", "标注多设备", "已核实台数"])}${select("证据", "evidence", ["", "claim", "tested"], ["全部资料", "品牌资料", "独立实测"])}${check("紧凑卡片", "compact")}<button class="reset" type="reset">重置</button></div><small>0 表示不限。默认按 34 家品牌归拢展示（前 5 家固定主推置顶），切换排序可按价格或单价全表对比。<a href="/brands/">查看全部 34 家机场目录 →</a> ${catalogNote}</small></fieldset><div class="out" aria-live="polite">${compact ? planTable(allPlans.slice(0, 6)) : brandGroupedTables(allPlans)}</div></form>`;
 const planSelect = select(
   "选择套餐",
   "plan",
