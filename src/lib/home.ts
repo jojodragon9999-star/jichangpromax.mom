@@ -72,21 +72,22 @@ export const clientList = () =>
     .join("");
 export const home = (studies: any[]) =>
   hero +
-  budget() +
   `
 <section>${heading("01", "本期主推 · 可信云", "/plans/", "全部套餐")}<p><span class="tag">合作推广</span> 以下为品牌提供的套餐资料，实际价格与条款请在付款前复核。</p>${planCards()}<div class="actions">${link("/brands/kexinyun/", "了解可信云 →")}${affiliate()}${link("/brands/", "查 34 家品牌与优惠码 →")}</div></section>
-<section>${heading("02", "按需求选择")}${gallery(needs)}</section>
-<section class="feature">${pose(4)}<div>${heading("03", "机场推荐与选购指南")}<p>先看首付和每次重置前的额度，用实际传输量乘以倍率。再核对线路说明、设备台数和客户端要求。品牌宣传需要单独的测试记录才能佐证，年付还要考虑停用后拿不回的余额。</p>${link("/airport-recommendation/", "阅读完整选购指南 →")}</div></section>
-<section>${heading("04", "真实套餐对比", "/compare/", "打开对比台")}${filters(true)}</section>
-<section>${heading("05", "原创研究中心", "/research/")}${studies
+<section id="all-brands">${heading("02", "34 家机场与优惠码", "/brands/", "独立页面查看")}${directory(false, false)}</section>` +
+  budget() +
+  `
+<section>${heading("03", "按需求选择")}${gallery(needs)}</section>
+<section class="feature">${pose(4)}<div>${heading("04", "机场推荐与选购指南")}<p>先看首付和每次重置前的额度，用实际传输量乘以倍率。再核对线路说明、设备台数和客户端要求。品牌宣传需要单独的测试记录才能佐证，年付还要考虑停用后拿不回的余额。</p>${link("/airport-recommendation/", "阅读完整选购指南 →")}</div></section>
+<section>${heading("05", "真实套餐对比", "/compare/", "打开对比台")}${filters(true)}</section>
+<section>${heading("06", "原创研究中心", "/research/")}${studies
     .slice(0, 4)
     .map(
       (r, i) =>
         `<a class="archive" href="/${r.slug}/"><b>FILE 0${i + 1}</b><span>${r.title}</span>↗</a>`,
     )
     .join("")}</section>
-<section>${heading("06", "选购手记", "/guides/")}${gallery(guides)}</section>
-<section>${heading("07", "客户端知识中心", "/clients/", "兼容矩阵")}${clientList()}</section>
-<section>${heading("08", "品牌与优惠码", "/brands/", "查看全部 34 家")}${directory(true)}</section>
+<section>${heading("07", "选购手记", "/guides/")}${gallery(guides)}</section>
+<section>${heading("08", "客户端知识中心", "/clients/", "兼容矩阵")}${clientList()}</section>
 <section>${heading("09", "常见问题", "/faq/")}${folds(faq)}</section>
 <section class="feature">${pose(6)}<div>${heading("10", "编辑透明度")}<p>我们按资料来源记录套餐，按实际计费周期算账。合作位置有独立标识，不改变计算顺序。网络实测需记录环境和样本，目前没有可发布的测速结果。</p><div class="actions">${link("/methodology/", "研究方法")}${link("/disclosure/", "商业披露")}${link("/contact/", "提交更正 ↗")}</div></div></section>`;

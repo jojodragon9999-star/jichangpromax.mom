@@ -186,6 +186,10 @@ document.querySelectorAll<HTMLFormElement>("form[data-tool]").forEach((f) => {
           (s("devices") !== "multi" || /不限|多设备/.test(p.devices)) &&
           s("evidence") !== "tested",
       );
+      set.sort(
+        (a, b) =>
+          Number(b.brandId === "kexinyun") - Number(a.brandId === "kexinyun"),
+      );
       const visible = set.slice(0, limit);
       result(
         `<p>共 ${set.length} 条 · 已显示 ${visible.length} 条</p>` +
@@ -372,26 +376,6 @@ document.querySelectorAll<HTMLFormElement>("form[data-tool]").forEach((f) => {
       f.querySelectorAll<HTMLButtonElement>(
         `[data-set-field="${name}"]`,
       ).forEach((b) => b.classList.toggle("active", b === btn));
-      refresh();
-    };
-  });
-  f.querySelectorAll<HTMLButtonElement>("[data-filter-preset]").forEach((btn) => {
-    btn.onclick = () => {
-      const setVal = (name: string, value: string) => {
-        const el = f.elements.namedItem(name) as
-          | HTMLInputElement
-          | HTMLSelectElement
-          | null;
-        if (el) el.value = value;
-      };
-      setVal("cycle", btn.dataset.cycle || "");
-      setVal("gb", btn.dataset.gb || "0");
-      setVal("limit", btn.dataset.limit || "0");
-      setVal("sort", btn.dataset.sort || "price");
-      limit = f.dataset.compact === "true" ? 6 : 20;
-      f.querySelectorAll<HTMLButtonElement>("[data-filter-preset]").forEach(
-        (b) => b.classList.toggle("active", b === btn),
-      );
       refresh();
     };
   });

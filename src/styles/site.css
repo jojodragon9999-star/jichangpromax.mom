@@ -1779,6 +1779,99 @@ form[data-tool="filters"] .quick-gb {
   gap: 16px 24px;
   align-items: start;
 }
+.brand-list .postcard[hidden] {
+  display: none;
+}
+.value-picks {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0 28px;
+}
+.vp-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px 20px;
+  padding: 16px 18px;
+  background: var(--light);
+  border: var(--line);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.vp-card.primary {
+  background: #ffe3ec;
+}
+.vp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+.vp-card p {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.65;
+}
+.vp-meta {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+.vp-meta code {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #fff3c0;
+  font: bold 14px ui-monospace, monospace;
+}
+.vp-act .pill {
+  min-height: 44px;
+  padding: 6px 16px;
+  font-size: 14px;
+}
+@media (max-width: 680px) {
+  .vp-card {
+    grid-template-columns: 1fr;
+  }
+}
+.rank-table {
+  font-size: 14px;
+  border: var(--line);
+}
+.rank-table td,
+.rank-table th {
+  padding: 11px 12px;
+}
+.rank-table tr.rk-top {
+  background: #ffe3ec;
+}
+.rk-badge {
+  display: inline-block;
+  color: var(--dark);
+  font: 800 14px Manrope, sans-serif;
+}
+.rk-yes {
+  color: #16794b;
+  font-weight: 800;
+}
+.rk-na {
+  color: #8a7f84;
+}
+.rank-table code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #fff3c0;
+  font: bold 13px ui-monospace, monospace;
+}
+.rk-go {
+  margin-left: 4px;
+  color: var(--dark);
+  font-weight: 800;
+}
+.rk-foot {
+  font-size: 14px;
+  color: var(--color-muted);
+}
 .row-main,
 .row-side {
   min-width: 0;

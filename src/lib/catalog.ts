@@ -106,7 +106,7 @@ function planPreview(b: Brand) {
     .join("")}</ul>`;
 }
 const TOP_FIVE = ["kexinyun", "muguang", "weifeng", "feimao", "dalaoyun"];
-export const directory = (compact = false) => {
+export const directory = (compact = false, showHeading = true) => {
   const topList = TOP_FIVE.map((id) => brands.find((b) => b.id === id)!).filter(
     Boolean,
   );
@@ -114,7 +114,7 @@ export const directory = (compact = false) => {
     ? topList
     : [...topList, ...brands.filter((b) => !TOP_FIVE.includes(b.id))];
   return `${compact ? "" : `<div class="switches brand-pick"><label>搜索品牌或优惠码<input id="brand-query" type="search" autocomplete="off" placeholder="输入品牌名或优惠码"></label><label>优惠信息<select id="kind">${options(["", "yes", "no"], ["全部品牌", "有优惠码", "未提供优惠码"])}</select></label><label>线路标注<select id="routes">${options(["", "IEPL", "IPLC", "BGP", "中转"], ["全部线路", "IEPL", "IPLC", "BGP", "中转"])}</select></label><button class="pill" type="button" id="apply-brands">确认筛选</button><button class="reset" type="button" id="clear-brands">清空筛选</button></div><p id="brand-count" role="status">共 ${list.length} 家 · 排列顺序不代表评分</p>`}
- ${compact ? "" : "<h2>品牌套餐与注册入口</h2>"}
+ ${compact || !showHeading ? "" : "<h2>品牌套餐与注册入口</h2>"}
  <p class="list-disclosure">本组含推广入口，注册可能为本站带来佣金。 <a href="/disclosure/">了解商业关系 →</a></p>
  <div class="postcards${compact ? "" : " brand-list"}">${list
    .map((b, idx) => {
